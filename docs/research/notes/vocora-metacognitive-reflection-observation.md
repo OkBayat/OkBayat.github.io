@@ -8,8 +8,8 @@ lang: en
 locale: en_US
 author: Mohammad Bayat
 date: 2026-11-18
-date_modified: 2026-11-18
-last_modified_date: 2026-11-18
+date_modified: 2026-11-23
+last_modified_date: 2026-11-23
 status: early-observation
 project: vocora
 note_type: first-person-field-note
@@ -86,7 +86,7 @@ Alongside that change in awareness, I reported the following approximate daily a
 
 | Observation window | My reported daily accuracy |
 | --- | --- |
-| Roughly five preceding months | Typically **65–72%** |
+| Before the reflection feature was introduced | Typically **65–72%** |
 | Approximately two weeks using the reflection feature | Approximately **78–82%** |
 
 Previously, days above 80% had been rare for me and usually involved unusually extensive practice.
