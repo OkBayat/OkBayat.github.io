@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: Leadership & Facilitation
 title: Leadership & Learning
 parent: Work
 nav_order: 2

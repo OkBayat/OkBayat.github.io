@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: Selected Work
 title: Selected Research-Related Work
 parent: Research & Practice
 nav_order: 2

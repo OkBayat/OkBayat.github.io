@@ -3,8 +3,8 @@ layout: default
 title: فصل دوم
 summary: ساختار زبان
 parent: ساختار جادو
-nav_order: 3
-permalink: /writing/essays/the-structure-of-magic/chapter-2
+nav_order: 2
+permalink: /writing/translations/the-structure-of-magic/chapter-2
 direction: rtl
 lang: fa
 locale: fa_IR

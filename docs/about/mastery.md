@@ -2,7 +2,7 @@
 layout: default
 title: Mastery
 parent: About
-nav_order: 3
+nav_order: 4
 direction: ltr
 description: "Mohammad Bayat's approach to mastery as sustained practice, feedback, revision, transfer, and responsibility."
 permalink: /about/mastery

@@ -1,8 +1,10 @@
 ---
 layout: default
+has_toc: false
+sidebar_parent: Writing
 title: Research Notes
 parent: Research & Practice
-nav_order: 5
+nav_order: 2
 nav_exclude: false
 direction: ltr
 description: "Working investigations, evidence reviews, field observations, and design decisions grouped by their primary body of work."
@@ -26,9 +28,6 @@ These notes are also discoverable in [All Writing](/writing/all) and, when conne
 ## Human Learning, Leadership & Transformation
 
 {% include canonical-work-list-en.html content_type="research-note" primary_body="human-transformation" %}
-
-- [Can the Learner Carry the Context?](/research-practice/notes/can-the-learner-carry-the-context) — A reading and inquiry note on reflective practice, double-loop learning, coaching, and learning that remains available across changing contexts.
-- [What Remains When the Course Ends?](/research-practice/notes/what-remains-when-the-course-ends) — A ten-day exploratory observation on whether leadership learning remains available across changing work and life contexts.
 
 These notes are also collected in [Selected Research-Related Work](/research-practice/publications).
 

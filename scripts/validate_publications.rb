@@ -9,6 +9,7 @@ ROOT = Pathname.new(__dir__).join("..").expand_path
 REGISTRY_PATH = ROOT.join("_data/publications.yml")
 
 CONTENT_DIRECTORIES = {
+  "podcast" => ROOT.join("docs/writing/podcast"),
   "essay" => ROOT.join("docs/writing/essays"),
   "research-note" => ROOT.join("docs/research/notes"),
   "reading-note" => ROOT.join("docs/writing/reading-notes"),
@@ -17,7 +18,8 @@ CONTENT_DIRECTORIES = {
 
 VALID_BODIES = %w[building human-transformation].freeze
 VALID_THEMES = %w[
-  software-ai-agent-systems
+  artificial-intelligence
+  software-engineering
   entrepreneurship-company-building
   systems-operations-decision-making
   project-reflections-social-impact
@@ -84,6 +86,22 @@ works = registry.is_a?(Hash) ? registry["works"] : nil
 validation.check(works.is_a?(Array), "_data/publications.yml must contain a works array")
 works = [] unless works.is_a?(Array)
 
+projects = registry.fetch("projects")
+project_ids = projects.map { |project| project.fetch("project") }
+validation.check(project_ids.uniq == project_ids, "duplicate project key")
+validation.check(registry.fetch("themes").keys.sort == VALID_THEMES.sort, "theme labels and controlled IDs differ")
+projects.each do |project|
+  validation.check((project.fetch("themes") - VALID_THEMES).empty?, "unknown project theme")
+end
+
+essay_sets = ROOT.glob("docs/writing/essays/topics/*.md").map do |path|
+  theme = front_matter(path).fetch("essay_theme")
+  ids = works.select { |work| work["content_type"] == "essay" && work.fetch("themes").include?(theme) }.map { |work| work.fetch("id") }
+  validation.check(!ids.empty?, "empty essay topic: #{theme}")
+  ids
+end
+validation.check(essay_sets.uniq == essay_sets, "essay topics must not return identical lists")
+
 registry_ids = []
 registry_editions = []
 
@@ -101,6 +119,8 @@ works.each_with_index do |work, work_index|
 
   validation.check(id.is_a?(String) && !id.empty?, "#{prefix}.id must be a non-empty string")
   registry_ids << id if id
+  validation.check(!project_ids.include?(id), "publication ID overlaps a project: #{id}")
+  validation.check(!work["project"] || project_ids.include?(work["project"]), "unknown project for #{id}")
   validation.check(CONTENT_DIRECTORIES.key?(content_type), "#{prefix}.content_type is unsupported: #{content_type.inspect}")
   validation.check(bodies.is_a?(Array) && !bodies.empty?, "#{prefix}.bodies_of_work must be a non-empty array")
   validation.check(bodies.is_a?(Array) && bodies.all? { |body| VALID_BODIES.include?(body) }, "#{prefix}.bodies_of_work contains an unsupported body")
@@ -150,8 +170,9 @@ CONTENT_DIRECTORIES.each do |content_type, directory|
   validation.check(directory.directory?, "missing canonical content directory: #{directory.relative_path_from(ROOT)}")
   next unless directory.directory?
 
-  directory.glob("*.md").sort.each do |path|
-    next if path.basename.to_s == "index.md"
+  pattern = content_type == "podcast" ? "*/index.md" : "*.md"
+  directory.glob(pattern).sort.each do |path|
+    next if path == directory.join("index.md")
 
     metadata = front_matter(path)
     validation.check(metadata.is_a?(Hash), "#{path.relative_path_from(ROOT)} must contain YAML front matter")

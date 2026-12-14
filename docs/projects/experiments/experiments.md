@@ -1,8 +1,9 @@
 ---
 layout: default
+sidebar_parent: Project Records
 title: Experiments
 parent: Projects
-nav_order: 5
+nav_order: 6
 nav_exclude: false
 direction: ltr
 description: "Documented product and research experiments, including methods, results, and limitations."

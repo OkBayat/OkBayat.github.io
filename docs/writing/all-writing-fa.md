@@ -1,8 +1,9 @@
 ---
 layout: default
+nav_exclude: true
 title: همه‌ی نوشته‌ها
 parent: Writing
-nav_order: 5
+nav_order: 6
 direction: rtl
 lang: fa
 locale: fa_IR
@@ -64,6 +65,7 @@ permalink: /writing/all-fa
 
 ## سوابق پروژه، برنامه و رسانه
 
+- [Photora](/work/projects/photora) — عکاسی محصول با کمک هوش مصنوعی.
 - [K2Quant](/work/projects/k2quant) — سیستم‌های کمی، نرم‌افزار، هوش مصنوعی، عملیات فنی و شرکت‌سازی.
 - [Vocora](/work/projects/vocora) — استارت‌آپ من برای یادگیری زبان انگلیسی و آمادگی IELTS.
 - [K2 OS](/work/projects/k2-os) — پروژه‌ی سیستم‌عامل کسب‌وکار که در حال مستندسازی است.

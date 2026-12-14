@@ -78,9 +78,9 @@ Code is always rendered left-to-right, including inside Persian pages. Use inlin
 
 ### Keep navigation structured
 
-The sidebar has six top-level links. Only these six durable hubs set `primary_nav: true`: Home, About, Work, Research & Practice, Writing, and Contact. No article, note, project detail, concept page, course record, or secondary index may opt into the primary navigation.
+The sidebar has six top-level links. Only these six durable hubs set `primary_nav: true`: Home, About, Work, Writing, Research, and Contact. No article, note, project detail, concept page, course record, or secondary index may opt into the primary navigation.
 
-The sidebar expands to show the direct children of each hub, the next level under Projects and Leadership & Learning, and the five essay topic indexes. Use `nav_exclude: true` to omit a page. The title opens the page and the arrow toggles its children. Mobile opens one sibling branch at a time. Breadcrumbs and section indexes still use the full tree.
+The sidebar expands into sections, project groups and essay topics. Use `sidebar_title` for concise labels and `sidebar_parent` to place a section under a different sidebar heading while preserving its canonical parent and breadcrumbs. Use `nav_exclude: true` to omit a page. The title opens the page and the arrow toggles its children. Mobile opens one sibling branch at a time. Breadcrumbs and section indexes still use the full tree.
 
 Each section must have only one navigation page. Do not keep two pages with the same `title` and `permalink`.
 
@@ -135,7 +135,7 @@ Each conceptual work appears exactly once and declares:
   bodies_of_work:
     - building
   themes:
-    - software-ai-agent-systems
+    - software-engineering
   project: k2quant
   summary: A concise description used by publication indexes.
   editions:
@@ -145,7 +145,9 @@ Each conceptual work appears exactly once and declares:
       url: /canonical/url
 ```
 
-Project Records, Program Records, and Experiment Reports remain indexed manually until their volume justifies extending the registry. They still follow the same one-page and topical-index principles.
+Explore All at `/writing/explore` uses the publication registry for three independent filters. Each work has one `content_type`, one or more `themes` and an optional `project` matching a key in the registry’s `projects` list. Unassigned works appear under Independent. Project records link to their original pages. Podcast series use one work per series. The projects list can include field and program records. Use the appropriate content type so program records remain distinct. The experiments index stays in the full index until reports are available.
+
+Use query parameters such as `?type=research-note&project=vocora`, `?topic=software-engineering` or `?lang=fa` for filtered views. Each essay topic page declares its own `essay_theme`. CI checks for empty and identical topic lists. Use AI for evaluation and judgment, software for implementation, leadership for coordination and learning for transfer or retention. Cross-list when both apply.
 
 ### Bilingual and multilingual works
 
@@ -177,7 +179,8 @@ A work may belong to both. `primary_body` determines its primary grouping in typ
 
 Use focused, durable themes rather than creating a tag for every phrase:
 
-- `software-ai-agent-systems`
+- `artificial-intelligence`
+- `software-engineering`
 - `entrepreneurship-company-building`
 - `systems-operations-decision-making`
 - `project-reflections-social-impact`
@@ -203,8 +206,8 @@ Do not use tags as a substitute for publication architecture.
 Home
 About
 Work
-Research & Practice
 Writing
+Research
 Contact
 ```
 
@@ -213,9 +216,9 @@ These are the only top-level rows in the global sidebar. They are ordered with `
 Each hub provides the next layer of discovery:
 
 - **About** links Biography, Professional Journey, Mastery, Values, Curriculum Vitae, and Resume.
-- **Work** links the Projects and Leadership & Learning hubs, which in turn expose companies, software, leadership practice, facilitation, programs, courses, and project records.
-- **Research & Practice** links Research Profile, Selected Research-Related Work, Selected Work in Human Learning and Transformation, Methods, Ethics & Evidence, Research Notes, and Timeline.
-- **Writing** links Essays, Reading Notes, Translations, Podcast, and All Writing.
+- **Work** groups Companies & Products, Leadership & Facilitation, and Other Projects.
+- **Research** links Profile, Selected Work, Research Areas and Methods & Evidence. Its canonical title is Research & Practice.
+- **Writing** links Explore All, Essays, Research Notes, Reading Notes, Translations and Podcast. All Writing remains available in both languages via the section index and footer.
 - **Contact** links Schedule a Meeting.
 
 Individual articles, research and reading notes, course records, and deeper project pages remain accessible through indexes and search. The footer provides secondary discovery links to All Writing, Reading Notes, Translations, Podcast, Archive, rights and licensing, and public profiles. It does not contain a global language selector.
@@ -224,7 +227,7 @@ Individual articles, research and reading notes, course records, and deeper proj
 
 Research & Practice answers: **What question is being pursued, with what method, evidence, ethical boundary, and uncertainty?**
 
-Writing answers: **What kind of authored or source-dependent work is this?** Essays, Reading Notes, Translations, and audio work remain distinct. Research Notes live under Research & Practice because their status and evidence boundaries are part of the research portfolio.
+Writing answers: **What kind of authored or source-dependent work is this?** Essays, Reading Notes, Translations, and audio work remain distinct. Research Notes appear under Writing in the sidebar and live under Research & Practice because their status and evidence boundaries are part of the research portfolio.
 
 ### Why Work is separate from Research & Practice
 
@@ -325,7 +328,7 @@ Reports with an explicit question, hypothesis, method, participants or dataset, 
 ### Essays publishing model
 
 - `/writing/essays/...` is the canonical home for original arguments and synthesis.
-- `/writing/essays` groups works by primary body and durable theme;
+- `/writing/essays` lists each essay once and links to its topic indexes.
 - `/writing/essays/topics/...` provides subject discovery without copying articles;
 - bilingual editions appear as one conceptual work with multiple language links.
 - All Writing, Selected Research-Related Work, and project indexes may cross-list the same essay.
@@ -338,7 +341,7 @@ Reports with an explicit question, hypothesis, method, participants or dataset, 
 - `/research-practice/human-learning-transformation` — a focused path through work on reflective practice, changing learning contexts, group processes, facilitation, arts-informed inquiry, and leadership;
 - `/research-practice/methods-ethics-evidence` — public evidence and participant-protection standard;
 - `/research-practice/notes/...` — canonical research, field, literature, and design notes and reviews;
-- `/research-practice/timeline` — chronological archive of registered published work.
+- The former timeline redirects to `/writing/explore`.
 
 ### Projects publishing model
 

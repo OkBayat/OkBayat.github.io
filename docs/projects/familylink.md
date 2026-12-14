@@ -1,9 +1,10 @@
 ---
 layout: default
+sidebar_parent: Project Records
 title: FamilyLink
 description: "A privacy-conscious record of FamilyLink, a long-running family-support project that is paused while its operating model is reconsidered."
 parent: Projects
-nav_order: 4
+nav_order: 5
 direction: ltr
 lang: en
 locale: en_US
@@ -53,6 +54,8 @@ This page records what FamilyLink tried to do, what it delivered, what is still 
 1. TOC
 {:toc}
 </details>
+
+[Explore related writing and project records](/writing/explore?project=familylink)
 
 ## Current Status
 

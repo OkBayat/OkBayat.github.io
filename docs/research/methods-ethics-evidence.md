@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: Methods & Evidence
 title: Methods, Ethics & Evidence
 parent: Research & Practice
 nav_order: 4

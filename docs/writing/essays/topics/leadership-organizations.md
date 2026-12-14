@@ -1,7 +1,9 @@
 ---
 layout: default
+sidebar_title: Leadership
 title: Leadership & Organizations
 parent: Essays
+essay_theme: leadership-identity-coordination
 nav_order: 4
 direction: ltr
 description: "Essays about leadership, organizations, identity, coordination, commitment, and responsibility."
@@ -12,10 +14,6 @@ permalink: /writing/essays/topics/leadership-organizations
 
 This topic collects original arguments about leadership, identity, coordination, organizational context, commitment, and responsibility.
 
-{% for work in site.data.publications.works %}
-{% if work.content_type == "essay" and work.themes contains "leadership-identity-coordination" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
-{% endif %}
-{% endfor %}
+{% include canonical-work-list-en.html content_type="essay" theme=page.essay_theme %}
 
-Programs and practice records remain discoverable through [Work](/work).
+[Explore this topic across all formats](/writing/explore?topic={{ page.essay_theme }})

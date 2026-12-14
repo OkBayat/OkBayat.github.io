@@ -1,8 +1,9 @@
 ---
 layout: default
+sidebar_parent: Project Records
 title: K2 OS
 parent: Projects
-nav_order: 3
+nav_order: 4
 direction: ltr
 description: "A working project for documenting and organizing recurring business operations."
 permalink: /work/projects/k2-os

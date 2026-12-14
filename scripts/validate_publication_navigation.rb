@@ -95,6 +95,7 @@ end
 
 canonical_index_urls = {
   "essay" => "/writing/essays",
+  "podcast" => "/writing/podcast",
   "research-note" => "/research-practice/notes",
   "reading-note" => "/writing/reading-notes",
   "translation" => "/writing/translations"
@@ -189,7 +190,7 @@ secondary_hubs = %w[
   /writing/reading-notes
   /writing/translations
   /writing/podcast
-  /writing/all
+  /writing/explore
   /research-practice/publications
 ]
 

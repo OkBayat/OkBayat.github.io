@@ -14,6 +14,8 @@ permalink: /work/projects/k2quant
 
 K2Quant is the main company-building part of my work. It is where I develop and operate software for quantitative and market-related systems while working on the practical problems of reliability, decision-making, team coordination, and organizational development.
 
+[Explore related writing and project records](/writing/explore?project=k2quant)
+
 ## Current Focus
 
 - Building and maintaining quantitative software systems

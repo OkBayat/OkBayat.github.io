@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: CV
 title: Curriculum Vitae
 parent: About
 nav_order: 5

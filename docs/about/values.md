@@ -2,7 +2,7 @@
 layout: default
 title: Values
 parent: About
-nav_order: 4
+nav_order: 3
 direction: ltr
 description: "The values Mohammad Bayat uses to guide decisions, organizations, learning, research, and public work."
 permalink: /about/values

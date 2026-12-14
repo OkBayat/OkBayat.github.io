@@ -3,8 +3,8 @@ layout: default
 title: فصل اول
 summary: ساختار انتخاب
 parent: ساختار جادو
-nav_order: 3
-permalink: /writing/essays/the-structure-of-magic/chapter-1
+nav_order: 1
+permalink: /writing/translations/the-structure-of-magic/chapter-1
 direction: rtl
 lang: fa
 locale: fa_IR

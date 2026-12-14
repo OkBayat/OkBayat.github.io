@@ -54,13 +54,15 @@
   
     {%- include components/nav/children.html node=node ancestors=include.ancestors all=include.all -%}
 
+    {% assign nav_label = node.title %}
+    {% unless include.all %}{% assign nav_label = node.sidebar_title | default: node.title %}{% endunless %}
     <li class="nav-list-item{% if nav_fa_page %} nav-list-item-bilingual{% endif %}{% if nav_children.size >= 1 %} nav-list-item-has-children{% endif %}">
       {%- if nav_children.size >= 1 -%}
-      <button class="nav-list-expander btn-reset" aria-label="Toggle {{ node.title | escape }}" aria-expanded="false">
+      <button class="nav-list-expander btn-reset" aria-label="Toggle {{ nav_label | escape }}" aria-expanded="false">
         <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
       </button>
       {%- endif -%}
-      <a href="{{ node.url | relative_url }}" class="nav-list-link" title="{{ node.title | escape }}">{{ node.title }}</a>
+      <a href="{{ node.url | relative_url }}" class="nav-list-link" title="{{ node.title | escape }}">{{ nav_label | escape }}</a>
       {%- if nav_fa_page -%}
       <a href="{{ nav_fa_page.url | relative_url }}" class="nav-list-language-link" lang="fa" hreflang="fa" aria-label="Open the Persian version of {{ node.title | escape }}" title="Persian version">FA</a>
       {%- endif -%}

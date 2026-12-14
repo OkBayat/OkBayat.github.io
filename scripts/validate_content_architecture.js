@@ -181,14 +181,14 @@ for (const page of pages) {
 const expectedPages = {
   "docs/about/index.md": ["/about", undefined, "2"],
   "docs/work/index.md": ["/work", undefined, "3"],
-  "docs/research/index.md": ["/research-practice", undefined, "4"],
+  "docs/research/index.md": ["/research-practice", undefined, "5"],
   "docs/projects/index.md": ["/work/projects", "Work", "1"],
   "docs/leadership-learning/index.md": [
     "/work/leadership-learning",
     "Work",
     "2",
   ],
-  "docs/writing/index.md": ["/writing", undefined, "5"],
+  "docs/writing/index.md": ["/writing", undefined, "4"],
   "docs/contact.md": ["/contact", undefined, "6"],
   "docs/contact/calendar-en.md": ["/contact/calendar", "Contact", "1"],
   "docs/about/cv.md": ["/about/cv", "About", "5"],
@@ -216,26 +216,22 @@ const expectedPages = {
   "docs/research/notes/index.md": [
     "/research-practice/notes",
     "Research & Practice",
-    "5",
+    "2",
   ],
-  "docs/research/timeline.md": [
-    "/research-practice/timeline",
-    "Research & Practice",
-    "6",
-  ],
+  "docs/writing/explore.md": ["/writing/explore", "Writing", "0"],
   "docs/writing/essays/index.md": ["/writing/essays", "Writing", "1"],
   "docs/writing/reading-notes/index.md": [
     "/writing/reading-notes",
     "Writing",
-    "2",
+    "3",
   ],
   "docs/writing/translations/index.md": [
     "/writing/translations",
     "Writing",
-    "3",
+    "4",
   ],
-  "docs/writing/podcast/index.md": ["/writing/podcast", "Writing", "4"],
-  "docs/writing/all-writing-en.md": ["/writing/all", "Writing", "5"],
+  "docs/writing/podcast/index.md": ["/writing/podcast", "Writing", "5"],
+  "docs/writing/all-writing-en.md": ["/writing/all", "Writing", "6"],
 }
 
 for (const [file, [permalink, parent, navOrder]] of Object.entries(
@@ -269,9 +265,9 @@ const expectedPrimaryNavigation = new Map([
   ["docs/work/index.md", ["Work", "/work", "3"]],
   [
     "docs/research/index.md",
-    ["Research & Practice", "/research-practice", "4"],
+    ["Research & Practice", "/research-practice", "5"],
   ],
-  ["docs/writing/index.md", ["Writing", "/writing", "5"]],
+  ["docs/writing/index.md", ["Writing", "/writing", "4"]],
   ["docs/contact.md", ["Contact", "/contact", "6"]],
 ])
 

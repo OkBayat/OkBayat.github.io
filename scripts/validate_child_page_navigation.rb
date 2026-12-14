@@ -69,6 +69,7 @@ end
 
 writing_url = "/writing"
 writing_children = %w[
+  /writing/explore
   /writing/essays
   /writing/reading-notes
   /writing/translations

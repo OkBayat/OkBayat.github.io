@@ -1,7 +1,9 @@
 ---
 layout: default
+has_toc: false
+sidebar_title: Research
 title: Research & Practice
-nav_order: 4
+nav_order: 5
 primary_nav: true
 direction: ltr
 description: "Mohammad Bayat's research profile, selected research-related work, methods, ethics, evidence standards, notes, reviews, and publication timeline."
@@ -23,7 +25,7 @@ This portfolio does not present professional experience as academic proof. It br
 - [Selected Work in Human Learning and Transformation](/research-practice/human-learning-transformation) provides a focused path through work on reflective practice, learning across changing contexts, group processes, facilitation, and leadership.
 - [Methods, Ethics & Evidence](/research-practice/methods-ethics-evidence) states how I distinguish observation, self-report, interpretation, and research evidence.
 - [Research Notes & Reviews](/research-practice/notes) contains investigations, field notes, evidence reviews, and design questions.
-- [Timeline](/research-practice/timeline) is a chronological archive of published essays, notes, reviews, and translations.
+- [Explore All](/writing/explore) lets you filter writing and projects by topic, type, project, and language.
 
 ## Relationship to the Rest of the Site
 

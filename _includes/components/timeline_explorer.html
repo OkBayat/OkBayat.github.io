@@ -7,21 +7,15 @@
 
 <section class="timeline-explorer" data-timeline-explorer aria-labelledby="timeline-title">
   <header class="timeline-page-intro">
-    <span class="timeline-eyebrow">Published archive</span>
-    <h1 id="timeline-title">Research &amp; Writing Timeline</h1>
-    <p class="timeline-intro-copy">
-      A chronological view of published essays, research notes, reading notes, and translations.
-    </p>
-    <p class="timeline-intro-note">
-      <span class="timeline-spark" aria-hidden="true">↗</span>
-      <span>Newest entries appear first. Use the filters to browse by subject, content type, or language. New registered publications appear automatically on the next build.</span>
-    </p>
+    <span class="timeline-eyebrow">Writing &amp; projects</span>
+    <h1 id="timeline-title">Explore All</h1>
+    <p class="timeline-intro-copy">Choose a type, topic or project. Combine filters to narrow your search.</p>
   </header>
 
-  <div class="timeline-filters-panel" role="search" aria-label="Timeline filters">
+  <div class="timeline-filters-panel" role="search" aria-label="Explore filters">
     <div class="timeline-filter-topline">
       <div class="timeline-search-wrap">
-        <label class="timeline-sr-only" for="timeline-search">Search the timeline</label>
+        <label class="timeline-sr-only" for="timeline-search">Search writing and projects</label>
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <circle cx="11" cy="11" r="7"></circle>
           <path d="m20 20-4-4"></path>
@@ -57,11 +51,14 @@
     <div class="timeline-filter-group" role="group" aria-labelledby="timeline-type-label">
       <span id="timeline-type-label" class="timeline-filter-label">Type</span>
       <div class="timeline-chip-row" data-timeline-type-chips>
-        <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">All publications</button>
+        <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">All types</button>
         <button class="timeline-chip" type="button" data-filter-value="essay" aria-pressed="false">Essays</button>
         <button class="timeline-chip" type="button" data-filter-value="research-note" aria-pressed="false">Research notes</button>
         <button class="timeline-chip" type="button" data-filter-value="reading-note" aria-pressed="false">Reading notes</button>
         <button class="timeline-chip" type="button" data-filter-value="translation" aria-pressed="false">Translations</button>
+        <button class="timeline-chip" type="button" data-filter-value="podcast" aria-pressed="false">Podcast</button>
+        <button class="timeline-chip" type="button" data-filter-value="project" aria-pressed="false">Project pages</button>
+        <button class="timeline-chip" type="button" data-filter-value="program" aria-pressed="false">Programs</button>
       </div>
     </div>
 
@@ -70,19 +67,35 @@
       <div class="timeline-chip-row" data-timeline-topic-chips>
         <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">All topics</button>
         {% for theme in site.data.publications.themes %}
-          <button class="timeline-chip" type="button" data-filter-value="{{ theme[0] | escape }}" aria-pressed="false">{{ theme[1].label }}</button>
+          <button class="timeline-chip" type="button" data-filter-value="{{ theme[0] | escape }}" aria-pressed="false">{{ theme[1].label | escape }}</button>
         {% endfor %}
+      </div>
+    </div>
+
+    <div id="projects" class="timeline-filter-group" role="group" aria-labelledby="timeline-project-label">
+      <span id="timeline-project-label" class="timeline-filter-label">Project</span>
+      <div class="timeline-chip-row" data-timeline-project-chips>
+        <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">Any project</button>
+        {% for project in site.data.publications.projects %}
+          <button class="timeline-chip" type="button" data-filter-value="{{ project.project }}" aria-pressed="false">{{ project.label | escape }}</button>
+        {% endfor %}
+        <button class="timeline-chip" type="button" data-filter-value="independent" aria-pressed="false">Independent</button>
       </div>
     </div>
   </div>
 
   <div class="timeline-results-bar">
-    <span data-timeline-result-count aria-live="polite">Loading timeline…</span>
+    <span data-timeline-result-count aria-live="polite"></span>
     <button class="timeline-reset-button" type="button" data-timeline-reset>Reset filters</button>
   </div>
 
   <div class="timeline-list" data-timeline-list>
-    {% for work in site.data.publications.works %}
+    {% assign entries = site.data.publications.works | concat: site.data.publications.projects %}
+    {% for work in entries %}
+      {% assign project = nil %}
+      {% if work.project %}
+        {% assign project = site.data.publications.projects | where: "project", work.project | first %}
+      {% endif %}
       {% assign body_record = site.data.publications.bodies_of_work[work.primary_body] %}
       {% for edition in work.editions %}
         {% assign edition_page = site.html_pages | where: "permalink", edition.url | first %}
@@ -91,7 +104,7 @@
         {% endunless %}
         {% assign entry_date = edition_page.date | default: edition_page.last_modified_date | default: edition_page.date_modified %}
         {% assign entry_summary = edition_page.timeline_summary | default: edition_page.description | default: work.summary %}
-        {% assign entry_thread = work.project | default: work.program | default: body_record.label %}
+        {% assign entry_thread = project.label | default: work.program | default: body_record.label %}
         {% assign entry_direction = edition_page.direction | default: "ltr" %}
 
         {% capture entry_topics %}{% for theme_id in work.themes %}{{ theme_id }} {% endfor %}{% endcapture %}
@@ -101,6 +114,8 @@
           class="timeline-item"
           data-timeline-item
           data-date="{% if entry_date %}{{ entry_date | date: "%Y-%m-%d" }}{% else %}0000-00-00{% endif %}"
+          data-work="{{ work.id | default: work.project | escape }}"
+          data-project="{{ work.project | default: 'independent' | escape }}"
           data-type="{{ work.content_type | escape }}"
           data-topic="{{ entry_topics | strip | escape }}"
           data-lang="{{ edition.lang | escape }}"
@@ -120,13 +135,13 @@
               <div class="timeline-entry-meta">
                 <span class="timeline-type-label">{{ work.content_type | replace: "-", " " }}</span>
                 <span class="timeline-language-label">{{ edition.label }}</span>
-                {% if entry_thread %}<span class="timeline-thread-label">{{ entry_thread | replace: "-", " " }}</span>{% endif %}
+                {% if entry_thread and work.content_type != "project" %}<span class="timeline-thread-label">{{ entry_thread | replace: "-", " " }}</span>{% endif %}
               </div>
 
               <h2 class="timeline-entry-title" lang="{{ edition.lang }}" dir="{{ entry_direction }}">
-                <a href="{{ edition.url | relative_url }}">{{ edition.title }}</a>
+                <a href="{{ edition.url | relative_url }}">{{ edition.title | escape }}</a>
               </h2>
-              <p class="timeline-entry-summary" lang="{{ edition.lang }}" dir="{{ entry_direction }}">{{ entry_summary }}</p>
+              <p class="timeline-entry-summary" lang="{{ edition.lang }}" dir="{{ entry_direction }}">{{ entry_summary | escape }}</p>
             </div>
 
             <footer class="timeline-entry-footer">
@@ -137,10 +152,15 @@
                   {% endfor %}
                 {% else %}
                   {% for theme_id in work.themes limit: 4 %}
-                    <button class="timeline-tag-button" type="button" data-timeline-tag="{{ theme_id | escape }}">{{ theme_id }}</button>
+                    <button class="timeline-tag-button" type="button" data-timeline-tag="{{ site.data.publications.themes[theme_id].label | escape }}">{{ site.data.publications.themes[theme_id].label | escape }}</button>
                   {% endfor %}
                 {% endif %}
               </div>
+              {% for other in work.editions %}
+                {% unless other.lang == edition.lang %}
+                  <a class="timeline-alternate" href="{{ other.url | relative_url }}" lang="{{ other.lang }}" hreflang="{{ other.lang }}">{{ other.label }}</a>
+                {% endunless %}
+              {% endfor %}
               <a class="timeline-entry-link" href="{{ edition.url | relative_url }}">
                 {% if edition.lang == "fa" %}مشاهده ←{% else %}Open →{% endif %}
               </a>
@@ -152,12 +172,12 @@
   </div>
 
   <div class="timeline-empty-state" data-timeline-empty hidden>
-    No timeline entries match these filters.
+    No matches. Try a different language or reset the filters.
   </div>
 
   <noscript>
-    <p class="timeline-noscript">JavaScript is required for filtering and sorting. The complete timeline is still listed above.</p>
+    <p class="timeline-noscript">JavaScript is required for filtering and sorting. All entries are listed above.</p>
   </noscript>
 </section>
 
-<script src="{{ '/assets/js/timeline.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/timeline.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

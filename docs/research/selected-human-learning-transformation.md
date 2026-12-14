@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: Research Areas
 title: Selected Work in Human Learning and Transformation
 parent: Research & Practice
 nav_order: 3

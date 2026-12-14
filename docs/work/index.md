@@ -1,5 +1,6 @@
 ---
 layout: default
+has_toc: false
 title: Work
 nav_order: 3
 primary_nav: true
@@ -10,29 +11,18 @@ permalink: /work
 
 # Work
 
-This section is the starting point for work I have founded, built, or directly led. It brings together two related forms of practice without treating every project, course, or professional observation as research evidence.
+## [Companies & Products](/work/projects)
 
-## Systems, Organizations & Projects
+- [K2Quant](/work/projects/k2quant) builds quantitative software and develops the systems behind its operation.
+- [Vocora](/work/projects/vocora) supports English self-study and IELTS preparation.
+- [Photora](/work/projects/photora) turns everyday product photos into advertising images with AI.
 
-This branch documents companies, startups, software, operating systems, bounded initiatives, and explicit experiments.
+## [Leadership & Facilitation](/work/leadership-learning)
 
-- [K2Quant](/work/projects/k2quant) — my quantitative-technology business, bringing together software engineering, artificial intelligence, and the operation of a technical organization.
-- [Vocora](/work/projects/vocora) — my language-learning startup, founded in July 2026, focused on English learning and IELTS preparation through structured self-study.
-- [Photora](/work/projects/photora) — my AI-assisted product-photography startup, founded in September 2026, for creating advertising and social-media images from ordinary product photos.
-- [K2 OS](/work/projects/k2-os) — a business operating-system project.
-- [FamilyLink](/work/projects/familylink) — a long-running family-support initiative that is currently paused.
-- [Experiments](/work/projects/experiments) — documented protocols and results when work meets the site's definition of an experiment.
+My work as a Leadership Facilitator at Gruccia informs how I think about learning, coordination, and responsibility. Explore my [leadership practice](/work/leadership-learning/leadership), [approach](/work/leadership-learning/perspective), [facilitation practice](/work/leadership-learning/learning-facilitation), [programs and field projects](/work/leadership-learning/human-transformation), and [course records](/work/leadership-learning/courses).
 
-## Leadership, Learning & Facilitation
+## [Other Projects](/work/projects/project-records)
 
-This branch documents professional perspective, leadership practice, facilitation, coaching, programs, and course records. My current professional work includes serving as a Leadership Facilitator at Gruccia; details are in my [CV](/about/cv) and [resume](/about/resume).
+[K2 OS](/work/projects/k2-os) documents business operations. [FamilyLink](/work/projects/familylink) records a paused family-support initiative and what I learned from it.
 
-- [Perspective](/work/leadership-learning/perspective) — principles connecting leadership, learning, context, and responsibility.
-- [Leadership](/work/leadership-learning/leadership) — leadership practice, source material, and organizational questions.
-- [Human Transformation](/work/leadership-learning/human-transformation) — field projects, programs, and practice records concerning learning, identity, language, context, and durable change.
-- [Learning & Facilitation](/work/leadership-learning/learning-facilitation) — learning settings, facilitator boundaries, coaching, and learner ownership.
-- [Courses](/work/leadership-learning/courses) — current and historical course records.
-
-## Evidence & Published Work
-
-[Research & Practice](/research-practice) explains the inquiry, evidence, ethical boundaries, and uncertainty connected to this work. [Writing](/writing) is the publication hub for essays, notes, translations, and media.
+[Browse writing by project](/writing/explore#projects) · [Research methods and evidence](/research-practice/methods-ethics-evidence)
