@@ -22,7 +22,10 @@
     document.documentElement.style.colorScheme = theme
 
     if (stylesheet) {
-      stylesheet.href = "/assets/css/just-the-docs-" + theme + ".css"
+      stylesheet.href = stylesheet.href.replace(
+        /-(light|dark)\.css/,
+        "-" + theme + ".css"
+      )
     }
 
     localStorage.setItem(storageKey, theme)
