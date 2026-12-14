@@ -13,6 +13,7 @@ date_modified: 2026-09-30
 last_modified_date: 2026-09-30
 seo:
   type: Article
+project_start: "2026-09"
 permalink: /work/projects/photora
 sitemap: true
 categories:

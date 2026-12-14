@@ -5,6 +5,7 @@ parent: Projects
 nav_order: 2
 direction: ltr
 description: "Vocora is Mohammad Bayat's language-learning startup, focused on English learning and IELTS preparation."
+project_start: "2026-07"
 permalink: /work/projects/vocora
 ---
 

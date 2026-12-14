@@ -20,7 +20,7 @@ Founder, Software Engineer, and Leadership Facilitator
 { Last updated December 14, 2026 | sub }
 
 <p class="cv-actions">
-  <a class="btn btn-primary" href="/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-2" download>Download CV as PDF</a>
+  <a class="btn btn-primary" href="/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-3" download>Download CV as PDF</a>
   <a class="btn btn-outline" href="/about/resume">View detailed Resume</a>
 </p>
 
@@ -92,9 +92,14 @@ I serve as CTO and Leadership Facilitator at Gruccia. My work also includes appr
 - Build Vocora, an English-learning and IELTS-preparation startup, developing its software and learning experience around structured lessons, language practice, and review.
 - Website: [vocora.ir](https://vocora.ir)
 
-### Gruccia — Chief Technology Officer (CTO) and Leadership Facilitator
+### Gruccia
 
-**CTO: Current · Leadership Facilitator: July 2024 - Present**
+**Chief Technology Officer (CTO) · Current**
+{: .cv-entry-meta }
+
+I took on responsibility for technology leadership in my second year at Gruccia while continuing to facilitate leadership development.
+
+**Leadership Facilitator · July 2024 - Present**
 {: .cv-entry-meta }
 
 As Leadership Facilitator, I work with the team on leadership practice, employee well-being, coordination, communication, and sales strategy.
@@ -216,7 +221,7 @@ The work in this section is independent and practice-based. It is distinct from 
 
 - Iranian Azerbaijani Turkish — Native
 - Persian — Second language
-- English — B1-B2
+- English — B2-C1
 
 ## Contact
 
@@ -229,4 +234,4 @@ The work in this section is independent and practice-based. It is distinct from 
 
 The PDF edition contains the same professional, credential, project, and research-status distinctions as this page.
 
-[Download Mohammad Bayat's CV as PDF](/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-2){: .btn .btn-primary download="mohammad-bayat-cv.pdf" }
+[Download Mohammad Bayat's CV as PDF](/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-3){: .btn .btn-primary download="mohammad-bayat-cv.pdf" }

@@ -545,6 +545,7 @@ for (const file of ["docs/about/cv.md", "docs/about/resume.md"]) {
     gruccia.length !== 1 ||
     !/Chief Technology Officer \(CTO\)/.test(gruccia[0]) ||
     !/Leadership Facilitator/.test(gruccia[0]) ||
+    !/second year/i.test(gruccia[0]) ||
     /\|/.test(gruccia[0]) ||
     !/July 2024 [-–] Present/.test(gruccia[0])
   ) {

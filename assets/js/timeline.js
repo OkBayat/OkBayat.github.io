@@ -16,7 +16,8 @@
     const normalize = (value) =>
       value
         .toLowerCase()
-        .replace(/ي/g, "ی")
+        .replace(/[يى]/g, "ی")
+        .replace(/[ـًٌٍَُِّْ]/g, "")
         .replace(/ك/g, "ک")
         .replace(/[\s\u200c]+/g, " ")
         .trim()
@@ -58,7 +59,12 @@
               item.dataset[name].split(" ").includes(selected[name])
           ) &&
           (language.value === "all" || item.dataset.lang === language.value) &&
-          searchable.get(item).includes(query)
+          (searchable.get(item).includes(query) ||
+            (/[آ-ی]/.test(query) &&
+              searchable
+                .get(item)
+                .replace(/ /g, "")
+                .includes(query.replace(/ /g, ""))))
       )
       // Prefer English when both editions match. Keep the alternate link in the card.
       const visible = new Map()

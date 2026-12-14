@@ -21,7 +21,7 @@ As the technical systems and organization grew, questions about communication, r
 
 That path also includes [FamilyLink](/work/projects/familylink), a long-running social-impact initiative that is now paused. In July 2026, I founded [Vocora](/work/projects/vocora), my language-learning startup focused on English learning and IELTS preparation. In September 2026, I founded [Photora](/work/projects/photora), an AI-assisted product-photography startup focused on advertising and social-media images for products.
 
-I also serve as CTO and Leadership Facilitator at Gruccia. I started facilitating leadership there in July 2024, supporting team coordination and organizational communication.
+I joined Gruccia as a Leadership Facilitator in July 2024, supporting team coordination and organizational communication. In my second year, I also became CTO. I continue to serve in both roles.
 
 Today, these experiences inform an independent [Research & Practice](/research-practice) portfolio. The portfolio does not treat professional observation as academic proof. It distinguishes published work, evidence type, uncertainty, and ethical boundaries.
 

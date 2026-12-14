@@ -1,0 +1,11 @@
+{% if page.related_ids.size > 0 %}
+  <aside class="related-writing" aria-labelledby="related-writing-title">
+    <hr>
+    <h2 id="related-writing-title">{% if page.lang == "fa" %}نوشته‌های مرتبط{% else %}Related Writing{% endif %}</h2>
+    <ul>
+      {% for related_id in page.related_ids %}
+        <li>{% include publication-link.html id=related_id %}</li>
+      {% endfor %}
+    </ul>
+  </aside>
+{% endif %}
