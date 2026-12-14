@@ -71,9 +71,8 @@ nav_link_block = extract_block(custom, ".nav-list-link")
 if nav_link_block.nil?
   errors << "could not find sidebar link overflow styles"
 else
-  errors << "sidebar links must hide overflowing titles" unless nav_link_block.include?("overflow: hidden")
-  errors << "sidebar links must preserve ellipsis truncation" unless nav_link_block.include?("text-overflow: ellipsis")
-  errors << "sidebar links must remain on one line" unless nav_link_block.include?("white-space: nowrap")
+  errors << "sidebar titles must wrap" unless nav_link_block.include?("white-space: normal")
+  errors << "long words must fit in narrow sidebars" unless nav_link_block.include?("overflow-wrap: anywhere")
 end
 
 language_link_block = extract_block(custom, ".nav-list-language-link")
