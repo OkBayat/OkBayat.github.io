@@ -1,9 +1,11 @@
 ---
 layout: default
+sidebar_parent: Work
+sidebar_title: Other Projects
 title: Project Records
 parent: Projects
-nav_order: 6
-nav_exclude: true
+nav_order: 3
+nav_exclude: false
 direction: ltr
 description: "Bounded products, systems, organizations, and social-impact initiatives built, operated, or explored by Mohammad Bayat."
 permalink: /work/projects/project-records

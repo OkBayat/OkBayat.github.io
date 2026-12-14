@@ -16,6 +16,8 @@ Vocora is my language-learning startup, focused on helping people build their En
 
 [Visit Vocora](https://vocora.ir){: .btn .btn-primary }
 
+[Explore related writing and project records](/writing/explore?project=vocora)
+
 ## Why I Founded Vocora
 
 I founded Vocora to make independent language study more structured: a clear path through lessons and practice, with review and progress that learners can return to over time.

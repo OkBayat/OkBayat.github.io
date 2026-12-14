@@ -1,5 +1,6 @@
 ---
 layout: default
+sidebar_title: Profile
 title: Research Profile
 parent: Research & Practice
 nav_order: 1

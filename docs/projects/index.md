@@ -1,5 +1,7 @@
 ---
 layout: default
+has_toc: false
+sidebar_title: Companies & Products
 title: Projects
 parent: Work
 nav_order: 1

@@ -8,7 +8,7 @@ require "yaml"
 ROOT = Pathname.new(__dir__).join("..").expand_path
 SITE_DIR = Pathname.new(ARGV.fetch(0, ROOT.join("_site").to_s)).expand_path
 REGISTRY_PATH = ROOT.join("_data/publications.yml")
-TIMELINE_URL = "/research-practice/timeline"
+TIMELINE_URL = "/writing/explore"
 
 
 def load_yaml(path)
@@ -39,7 +39,7 @@ def fail!(message)
 end
 
 registry = load_yaml(REGISTRY_PATH)
-works = registry.fetch("works")
+works = registry.fetch("works") + registry.fetch("projects")
 publication_urls = works.flat_map { |work| work.fetch("editions").map { |edition| edition.fetch("url") } }
 
 page_path = generated_page_path(SITE_DIR, TIMELINE_URL)
@@ -56,6 +56,12 @@ publication_urls.each do |url|
   fail!("registered publication is missing from generated timeline: #{url}")
 end
 
+registry.fetch("projects").each do |project|
+  key = project.fetch("project")
+  fail!("missing project filter #{key}") unless html.include?(%(data-filter-value="#{key}"))
+  fail!("missing project record #{key}") unless html.include?(%(data-project="#{key}"))
+end
+
 required_html_markers = [
   "data-timeline-explorer",
   "data-timeline-search",
@@ -63,6 +69,7 @@ required_html_markers = [
   "data-timeline-sort",
   "data-timeline-type-chips",
   "data-timeline-topic-chips",
+  "data-timeline-project-chips",
   "data-timeline-result-count",
   "data-timeline-reset",
   "data-timeline-list",

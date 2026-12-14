@@ -1,8 +1,9 @@
 ---
 layout: default
+has_toc: false
 title: Podcast
 parent: Writing
-nav_order: 4
+nav_order: 5
 direction: ltr
 description: "Audio conversations connected to Mohammad Bayat's writing and inquiry into human learning, language, identity, and transformation."
 permalink: /writing/podcast

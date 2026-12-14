@@ -1,8 +1,9 @@
 ---
 layout: default
+has_toc: false
 title: Reading Notes
 parent: Writing
-nav_order: 2
+nav_order: 3
 nav_exclude: false
 direction: ltr
 description: "Source-specific notes and interpretations, grouped by their primary relevance to building systems or human transformation."

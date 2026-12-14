@@ -13,22 +13,56 @@ bodies_of_work:
     url: /work/leadership-learning/human-transformation
 
 themes:
-  software-ai-agent-systems:
-    label: Software, AI & Agent Systems
+  artificial-intelligence:
+    label: Artificial Intelligence
+  software-engineering:
+    label: Software & Agents
   entrepreneurship-company-building:
-    label: Entrepreneurship & Company Building
+    label: Entrepreneurship
   systems-operations-decision-making:
-    label: Systems, Operations & Decision-Making
+    label: Systems & Decisions
   project-reflections-social-impact:
-    label: Project Reflections & Social Impact
+    label: Social Impact
   learning-memory-language:
     label: Learning, Memory & Language
   leadership-identity-coordination:
-    label: Leadership, Identity & Coordination
+    label: Leadership & Organizations
   relationships-acceptance:
-    label: Relationships, Acceptance & Completion
+    label: Relationships
   philosophy-worldview:
-    label: Philosophy, Worldview & Context
+    label: Philosophy & Worldview
+
+projects:
+  - project: vocora
+    label: Vocora
+    content_type: project
+    themes: [learning-memory-language, entrepreneurship-company-building]
+    editions:
+      - {lang: en, label: English, title: Vocora, url: /work/projects/vocora}
+  - project: k2quant
+    label: K2Quant
+    content_type: project
+    themes: [software-engineering, entrepreneurship-company-building, artificial-intelligence]
+    editions:
+      - {lang: en, label: English, title: K2Quant, url: /work/projects/k2quant}
+  - project: photora
+    label: Photora
+    content_type: project
+    themes: [artificial-intelligence, entrepreneurship-company-building]
+    editions:
+      - {lang: en, label: English, title: Photora, url: /work/projects/photora}
+  - project: k2-os
+    label: K2 OS
+    content_type: project
+    themes: [systems-operations-decision-making]
+    editions:
+      - {lang: en, label: English, title: K2 OS, url: /work/projects/k2-os}
+  - project: familylink
+    label: FamilyLink
+    content_type: project
+    themes: [project-reflections-social-impact]
+    editions:
+      - {lang: en, label: English, title: FamilyLink, url: /work/projects/familylink}
 
 works:
   - id: k2-llm-judge
@@ -37,7 +71,8 @@ works:
     bodies_of_work:
       - building
     themes:
-      - software-ai-agent-systems
+      - artificial-intelligence
+      - software-engineering
       - systems-operations-decision-making
     project: k2quant
     translation_key: k2-llm-judge
@@ -58,7 +93,7 @@ works:
     bodies_of_work:
       - building
     themes:
-      - software-ai-agent-systems
+      - software-engineering
       - systems-operations-decision-making
     project: k2quant
     translation_key: phase-oriented-agent-skills
@@ -79,7 +114,7 @@ works:
     bodies_of_work:
       - building
     themes:
-      - software-ai-agent-systems
+      - artificial-intelligence
       - systems-operations-decision-making
       - learning-memory-language
     project: k2quant
@@ -182,7 +217,7 @@ works:
       - human-transformation
       - building
     themes:
-      - software-ai-agent-systems
+      - artificial-intelligence
       - systems-operations-decision-making
       - learning-memory-language
       - leadership-identity-coordination
@@ -685,3 +720,39 @@ works:
         label: فارسی
         title: "تعهدی فراتر از خود؛ داستان شش ماهی که زندگی‌ام را تغییر داد"
         url: /writing/essays/commitment-beyond-self
+
+  - id: what-remains-when-the-course-ends
+    content_type: research-note
+    primary_body: human-transformation
+    bodies_of_work: [human-transformation]
+    themes: [learning-memory-language, leadership-identity-coordination]
+    summary: A ten-day follow-up on what participants said they carried from a leadership course into daily life.
+    editions:
+      - lang: en
+        label: English
+        title: "What Remains When the Course Ends?"
+        url: /research-practice/notes/what-remains-when-the-course-ends
+
+  - id: the-structure-of-magic
+    content_type: translation
+    primary_body: human-transformation
+    bodies_of_work: [human-transformation]
+    themes: [learning-memory-language, philosophy-worldview]
+    summary: Mohammad Bayat’s Persian translation of the first two chapters of The Structure of Magic by Richard Bandler and John Grinder.
+    editions:
+      - lang: fa
+        label: فارسی
+        title: ساختار جادو
+        url: /writing/translations/the-structure-of-magic
+
+  - id: inja-anja
+    content_type: podcast
+    primary_body: human-transformation
+    bodies_of_work: [human-transformation]
+    themes: [philosophy-worldview, leadership-identity-coordination]
+    summary: Persian conversations on worldview, language and the possibilities for change.
+    editions:
+      - lang: fa
+        label: فارسی
+        title: اینجا-آنجا
+        url: /writing/podcast/inja-anja

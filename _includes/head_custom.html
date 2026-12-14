@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="/assets/css/audio.css">
 
 {% if page.timeline_explorer %}
-<link rel="stylesheet" href="{{ '/assets/css/timeline.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/timeline.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <style>
 .timeline-entry-origin,
 .timeline-entry-origin[dir="rtl"] {

@@ -8,8 +8,13 @@
     nav_parenthood, nav_top_nodes, nav_top_node_titles, nav_ancestors.
 {%- endcomment -%}
 
-{%- assign nav_parenthood = include.pages
-      | where_exp: "item", "item.title != nil" | group_by: "parent" -%}
+{%- assign nav_titled = include.pages | where_exp: "item", "item.title != nil" -%}
+{%- if include.all == true -%}
+  {%- assign nav_parenthood = nav_titled | group_by: "parent" -%}
+{%- else -%}
+  {%- assign nav_parenthood = nav_titled
+        | group_by_exp: "item", "item.sidebar_parent | default: item.parent | default: ''" -%}
+{%- endif -%}
 
 {%- assign nav_top_nodes = nav_parenthood
       | where_exp: "item", "item.name == ''" | map: "items" | first -%}

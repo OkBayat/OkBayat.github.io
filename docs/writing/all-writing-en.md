@@ -1,8 +1,9 @@
 ---
 layout: default
+nav_exclude: true
 title: All Writing
 parent: Writing
-nav_order: 5
+nav_order: 6
 direction: ltr
 lang: en
 locale: en_US
@@ -18,40 +19,25 @@ Each conceptual work appears once below. A bilingual work is one entry with sepa
 
 ## Essays
 
-{% for work in site.data.publications.works %}
-{% if work.content_type == "essay" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %} — {{ work.summary }}
-{% endif %}
-{% endfor %}
+{% include canonical-work-list-en.html content_type="essay" %}
 
 Browse essay topics: [Artificial Intelligence](/writing/essays/topics/artificial-intelligence), [Software & Agentic Systems](/writing/essays/topics/software-agentic-systems), [Startups & Entrepreneurship](/writing/essays/topics/startups-entrepreneurship), [Leadership & Organizations](/writing/essays/topics/leadership-organizations), and [Learning & Human Transformation](/writing/essays/topics/learning-human-transformation).
 
 ## Research Notes
 
-{% for work in site.data.publications.works %}
-{% if work.content_type == "research-note" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %} — {{ work.summary }}
-{% endif %}
-{% endfor %}
+{% include canonical-work-list-en.html content_type="research-note" %}
 
 ## Reading Notes
 
-{% for work in site.data.publications.works %}
-{% if work.content_type == "reading-note" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %} — {{ work.summary }}
-{% endif %}
-{% endfor %}
+{% include canonical-work-list-en.html content_type="reading-note" %}
 
 ## Translations
 
-{% for work in site.data.publications.works %}
-{% if work.content_type == "translation" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %} — {{ work.summary }}
-{% endif %}
-{% endfor %}
+{% include canonical-work-list-en.html content_type="translation" %}
 
 ## Project, Program & Media Records
 
+- [Photora](/work/projects/photora) — AI-assisted product photography.
 - [K2Quant](/work/projects/k2quant) — quantitative systems, software, artificial intelligence, technical operations, and company-building.
 - [Vocora](/work/projects/vocora) — my language-learning startup, focused on English learning and IELTS preparation.
 - [K2 OS](/work/projects/k2-os) — a business operating-system project currently being documented.

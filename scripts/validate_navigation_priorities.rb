@@ -83,7 +83,7 @@ home_html = home_path.read(encoding: "UTF-8")
 raw_hrefs = navigation_hrefs(home_html)
 normalized_hrefs = raw_hrefs.map { |href| normalize_internal_url(href) }
 
-expected_primary_urls = %w[/ /about /work /research-practice /writing /contact]
+expected_primary_urls = %w[/ /about /work /writing /research-practice /contact]
 
 primary_urls = normalized_hrefs.select { |url| url.count("/") == 1 }
 unless primary_urls == expected_primary_urls
@@ -91,14 +91,21 @@ unless primary_urls == expected_primary_urls
 end
 
 nav = home_html.match(/<nav\b[^>]*id=["']site-nav["'][^>]*>(.*?)<\/nav>/mi)[1]
-%w[/about /work /work/projects /work/leadership-learning /research-practice /writing /writing/essays /contact].each do |url|
+%w[/about /work /work/projects /work/projects/project-records /work/leadership-learning /research-practice /writing /writing/essays /contact].each do |url|
   unless nav.match?(%r{<button[^>]*nav-list-expander[^>]*aria-expanded="false"[^>]*>(?:(?!</button>).)*</button>\s*<a href="#{Regexp.escape(url)}/?"}mi)
     abort "Missing disclosure for #{url}"
   end
 end
 
-%w[/about/cv /work/projects/vocora /writing/essays/topics/artificial-intelligence /contact/calendar /writing/all-fa].each do |url|
+%w[/about/cv /work/projects/vocora /writing/essays/topics/artificial-intelligence /contact/calendar /writing/explore /research-practice/notes /research-practice/publications-fa].each do |url|
   abort "Expected one sidebar link to #{url}" unless normalized_hrefs.count(url) == 1
+end
+
+writing_start = normalized_hrefs.index("/writing")
+research_start = normalized_hrefs.index("/research-practice")
+writing_links = normalized_hrefs[writing_start...research_start]
+unless writing_links[1] == "/writing/explore" && writing_links.include?("/research-practice/notes")
+  abort "Writing must start with Explore All and include Research Notes"
 end
 
 assert_page_links(
@@ -131,7 +138,7 @@ assert_page_links(
     /research-practice/publications
     /research-practice/methods-ethics-evidence
     /research-practice/notes
-    /research-practice/timeline
+    /writing/explore
   ]
 )
 
@@ -140,6 +147,8 @@ assert_page_links(
   "/writing",
   "Writing",
   %w[
+    /writing/explore
+    /research-practice/notes
     /writing/essays
     /writing/reading-notes
     /writing/translations

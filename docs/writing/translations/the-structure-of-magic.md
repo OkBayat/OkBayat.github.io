@@ -1,11 +1,14 @@
 ---
 layout: default
+categories: [writing, translations]
+tags: [زبان, روان‌درمانی, ترجمه]
+description: ترجمه‌ی فارسی دو فصل نخست کتاب ساختار جادو، اثر ریچارد بندلر و جان گریندر، به ترجمه‌ی محمد بیات.
 title: ساختار جادو
-parent: Essays
+parent: Translations
 direction: rtl
 lang: fa
 locale: fa_IR
-permalink: /writing/essays/the-structure-of-magic
+permalink: /writing/translations/the-structure-of-magic
 ---
 
 # ساختار جادو
