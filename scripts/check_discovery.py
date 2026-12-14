@@ -33,6 +33,11 @@ for url in paths:
     if related:
         recommendations += 1
         assert len(set(related)) == len(related) <= 3 and url not in related, url
+    if url == "/writing/essays/k2-llm-judge-en":
+        assert related, "Missing related writing for the LLM Judge essay"
+    if url.endswith("/1st-leadership-invitation"):
+        text = tree.xpath("//main")[0].text_content()
+        assert "۹ یکشنبه" in text and "۱۵۰" not in text
     if url in ("/about/cv", "/about/resume"):
         body = tree.xpath("//main")[0].text_content()
         assert "B2-C1" in body and "second year" in body and "Photora" not in body

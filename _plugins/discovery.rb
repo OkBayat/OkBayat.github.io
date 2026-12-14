@@ -6,7 +6,7 @@ require "json"
 module Discovery
   # Preserve Persian letters. Index a joined spelling alongside half-spaces.
   def self.tokens(text)
-    text.downcase.tr("يك", "یک").delete("ـًٌٍَُِّْ").scan(/[\p{L}\p{N}‌]+/u)
+    text.downcase.tr("يكى", "یکی").delete("ـًٌٍَُِّْ").scan(/[\p{L}\p{N}‌]+/u)
         .flat_map { |word| [word.delete("‌"), *word.split("‌")] }.uniq
   end
 

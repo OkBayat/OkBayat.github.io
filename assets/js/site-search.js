@@ -161,9 +161,9 @@
     target?.scrollIntoView({ block: "nearest" })
   })
   document.addEventListener("click", (e) => {
-    if (!e.target.closest(".search")) close()
+    if (!e.target.closest(".search, [data-timeline-site-search]")) close()
   })
   document.addEventListener("focusin", (e) => {
-    if (!e.target.closest(".search")) close()
+    if (!e.target.closest(".search, [data-timeline-site-search]")) close()
   })
 })()

@@ -13,6 +13,14 @@
       ],
     }))
     const selected = {}
+    const siteSearch = document.getElementById("search-input")
+    const expandSearch = find("site-search")
+    expandSearch.addEventListener("click", () => {
+      document.getElementById("main-header").classList.add("nav-open")
+      siteSearch.value = search.value
+      siteSearch.focus()
+      siteSearch.dispatchEvent(new Event("input", { bubbles: true }))
+    })
     const normalize = (value) =>
       value
         .toLowerCase()
@@ -78,6 +86,7 @@
       find("result-count").textContent =
         visible.size + (visible.size === 1 ? " result" : " results")
       find("empty").hidden = visible.size !== 0
+      expandSearch.hidden = !siteSearch || !query
     }
 
     function update() {
