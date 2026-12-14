@@ -90,26 +90,36 @@ jtd.onReady(function () {
   syncBackToTopVisibility()
 })
 
-// The theme opens exact matches. For an unlisted article, walk up the
-// canonical path to the closest visible section and open its ancestors.
+// Some older URLs predate their current category. Follow the generated
+// breadcrumbs to the nearest section that is visible in the sidebar.
 jtd.onReady(function () {
   var nav = document.getElementById("site-nav")
   if (!nav) return
 
   if (!nav.querySelector("a.active")) {
-    var path = document.location.pathname.replace(/\/+$/, "")
-    while (path.lastIndexOf("/") > 0) {
-      path = path.slice(0, path.lastIndexOf("/"))
-      var section = nav.querySelector('a[href="' + path + '"]')
-      if (!section) continue
-
+    var links = Array.from(nav.querySelectorAll("a.nav-list-link"))
+    var crumbs = Array.from(
+      document.querySelectorAll(".breadcrumb-nav a")
+    ).reverse()
+    var section
+    for (var crumb of crumbs) {
+      section = links.find((link) => link.pathname === crumb.pathname)
+      if (section) break
+    }
+    if (!section) {
+      var path = document.location.pathname.replace(/\/+$/, "")
+      while (!section && path.lastIndexOf("/") > 0) {
+        path = path.slice(0, path.lastIndexOf("/"))
+        section = links.find((link) => link.pathname === path)
+      }
+    }
+    if (section) {
       section.classList.add("active")
       var item = section.closest(".nav-list-item")
       while (item) {
         item.classList.add("active")
         item = item.parentElement.closest(".nav-list-item")
       }
-      break
     }
   }
 
