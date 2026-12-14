@@ -71,3 +71,19 @@ end
 Jekyll::Hooks.register :site, :post_render do |site|
   Discovery.search(site) if site.config["search_enabled"] && site.data["search_aliases"]
 end
+
+# Let jekyll-seo-tag emit the canonical image, Twitter card and JSON-LD.
+# An explicit image in front matter always takes precedence.
+Jekyll::Hooks.register :site, :pre_render do |site|
+  site.pages.each do |page|
+    next unless page.path.end_with?(".md") && page.data["title"]
+    next if page.data["image"] || page.data["search_exclude"]
+
+    path = page.url == "/" ? "/home" : page.url.chomp("/")
+    page.data["image"] = {
+      "path" => "/assets/share#{path}.png",
+      "width" => 1200, "height" => 630,
+      "alt" => page.url == "/" ? "Mohammad Bayat" : page.data["title"]
+    }
+  end
+end
