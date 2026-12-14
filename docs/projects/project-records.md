@@ -26,3 +26,9 @@ K2Quant, Vocora, and Photora are listed directly under [Projects](/work/projects
 - [FamilyLink](/work/projects/familylink) — a long-running family-support and caregiver-support initiative that paused in 2026 after its funding and operating model proved insufficiently independent and durable.
 
 A paused project remains publishable when its record clarifies what was built, what was delivered, what failed, what remains uncertain, and what would be required for a responsible return.
+
+## Field projects
+
+[Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle) explores how children take responsibility for learning together.
+
+[Browse project pages](/writing/explore?type=project) · [Experiments](/work/projects/experiments)

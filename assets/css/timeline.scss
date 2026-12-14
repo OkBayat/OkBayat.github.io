@@ -744,20 +744,35 @@ html[data-theme="dark"] .timeline-entry-card:hover {
 }
 
 
+.timeline-mobile-filter {
+  display: none;
+}
+
 @media (max-width: 45rem) {
   .timeline-filter-group .timeline-chip-row {
-    display: flex;
-    flex-wrap: nowrap;
-    padding: 0.2rem;
-    overflow-x: auto;
+    display: none;
   }
 
-  .timeline-chip-row .timeline-chip {
-    flex: none;
-    min-height: 2.5rem;
+  .timeline-filter-group .timeline-mobile-filter {
+    display: block;
+    min-width: 0;
   }
 
   .timeline-filters-panel .timeline-filter-group {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: 4.25rem minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .timeline-filters-panel .timeline-filter-topline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .timeline-filter-topline .timeline-search-wrap {
+    grid-column: 1 / -1;
+  }
+
+  .timeline-filter-topline .timeline-select-control {
+    padding-right: 0.25rem;
+    font-size: 0.875rem;
   }
 }

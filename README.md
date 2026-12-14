@@ -145,7 +145,7 @@ Each conceptual work appears exactly once and declares:
       url: /canonical/url
 ```
 
-Explore All at `/writing/explore` uses the publication registry for three independent filters. Each work has one `content_type`, one or more `themes` and an optional `project` matching a key in the registry’s `projects` list. Unassigned works appear under Independent. Project records link to their original pages. Podcast series use one work per series. Program records and experiment indexes remain in the full index.
+Explore All at `/writing/explore` uses the publication registry for three independent filters. Each work has one `content_type`, one or more `themes` and an optional `project` matching a key in the registry’s `projects` list. Unassigned works appear under Independent. Project records link to their original pages. Podcast series use one work per series. The projects list can include field and program records. Use the appropriate content type so program records remain distinct. The experiments index stays in the full index until reports are available.
 
 Use query parameters such as `?type=research-note&project=vocora`, `?topic=software-engineering` or `?lang=fa` for filtered views. Each essay topic page declares its own `essay_theme`. CI checks for empty and identical topic lists. Use AI for evaluation and judgment, software for implementation, leadership for coordination and learning for transfer or retention. Cross-list when both apply.
 

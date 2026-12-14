@@ -34,9 +34,7 @@
       selected[group.name] = button.dataset.filterValue
       for (const b of group.buttons)
         b.setAttribute("aria-pressed", String(b === button))
-      const row = button.parentElement
-      if (row.scrollWidth > row.clientWidth)
-        row.scrollLeft = button.offsetLeft - row.offsetLeft - 4
+      group.select.value = selected[group.name]
     }
 
     function sortItems() {
@@ -107,13 +105,30 @@
       applyFilters()
     }
 
-    for (const group of groups)
+    for (const group of groups) {
+      // Native selects keep all choices reachable on narrow screens.
+      const row = group.buttons[0].parentElement
+      const select = document.createElement("select")
+      select.className = "timeline-select-control timeline-mobile-filter"
+      select.setAttribute(
+        "aria-labelledby",
+        row.parentElement.getAttribute("aria-labelledby")
+      )
       for (const button of group.buttons) {
+        const value = button.dataset.filterValue
+        select.add(new Option(button.textContent.trim(), value))
         button.addEventListener("click", () => {
-          choose(group, button.dataset.filterValue)
+          choose(group, value)
           update()
         })
       }
+      select.addEventListener("change", () => {
+        choose(group, select.value)
+        update()
+      })
+      row.after(select)
+      group.select = select
+    }
     for (const tag of explorer.querySelectorAll("[data-timeline-tag]")) {
       tag.addEventListener("click", () => {
         search.value = tag.dataset.timelineTag

@@ -19,6 +19,8 @@ permalink: /writing
 - [Reading Notes](/writing/explore?type=reading-note) follow individual books and sources.
 - [Translations](/writing/explore?type=translation) present other authors’ work in translation.
 - [Podcast](/writing/explore?type=podcast) features conversations in Persian.
+- [Project pages](/writing/explore?type=project) describe companies, products and field projects.
+- [Programs](/writing/explore?type=program) document facilitation programs and their limits.
 
 [Read the Research Notes index](/research-practice/notes)
 

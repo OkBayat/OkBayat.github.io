@@ -92,7 +92,7 @@ has_toc: false
         <p class="home-eyebrow">Selected writing</p>
         <h2 id="selected-writing-title">Ideas developed through building and practice</h2>
       </div>
-      <a class="home-section-link" href="/writing">Browse all writing <span aria-hidden="true">&rarr;</span></a>
+      <a class="home-section-link" href="/writing/explore">Explore all writing <span aria-hidden="true">&rarr;</span></a>
     </header>
     <div class="home-writing-list">
       <a class="home-writing-card" href="/writing/essays/phase-oriented-agent-skills-en">

@@ -58,6 +58,7 @@ end
 
 registry.fetch("projects").each do |project|
   key = project.fetch("project")
+  fail!("missing type filter") unless html.include?(%(data-filter-value="#{project.fetch("content_type")}"))
   fail!("missing project filter #{key}") unless html.include?(%(data-filter-value="#{key}"))
   fail!("missing project record #{key}") unless html.include?(%(data-project="#{key}"))
 end

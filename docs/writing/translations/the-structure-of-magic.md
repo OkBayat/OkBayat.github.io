@@ -1,5 +1,8 @@
 ---
 layout: default
+author: Mohammad Bayat
+seo:
+  type: Article
 categories: [writing, translations]
 tags: [زبان, روان‌درمانی, ترجمه]
 description: ترجمه‌ی فارسی دو فصل نخست کتاب ساختار جادو، اثر ریچارد بندلر و جان گریندر، به ترجمه‌ی محمد بیات.

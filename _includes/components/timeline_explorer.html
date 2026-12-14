@@ -57,7 +57,8 @@
         <button class="timeline-chip" type="button" data-filter-value="reading-note" aria-pressed="false">Reading notes</button>
         <button class="timeline-chip" type="button" data-filter-value="translation" aria-pressed="false">Translations</button>
         <button class="timeline-chip" type="button" data-filter-value="podcast" aria-pressed="false">Podcast</button>
-        <button class="timeline-chip" type="button" data-filter-value="project" aria-pressed="false">Projects</button>
+        <button class="timeline-chip" type="button" data-filter-value="project" aria-pressed="false">Project pages</button>
+        <button class="timeline-chip" type="button" data-filter-value="program" aria-pressed="false">Programs</button>
       </div>
     </div>
 
@@ -74,7 +75,7 @@
     <div id="projects" class="timeline-filter-group" role="group" aria-labelledby="timeline-project-label">
       <span id="timeline-project-label" class="timeline-filter-label">Project</span>
       <div class="timeline-chip-row" data-timeline-project-chips>
-        <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">All projects</button>
+        <button class="timeline-chip" type="button" data-filter-value="all" aria-pressed="true">Any project</button>
         {% for project in site.data.publications.projects %}
           <button class="timeline-chip" type="button" data-filter-value="{{ project.project }}" aria-pressed="false">{{ project.label | escape }}</button>
         {% endfor %}
@@ -91,7 +92,10 @@
   <div class="timeline-list" data-timeline-list>
     {% assign entries = site.data.publications.works | concat: site.data.publications.projects %}
     {% for work in entries %}
-      {% assign project = site.data.publications.projects | where: "project", work.project | first %}
+      {% assign project = nil %}
+      {% if work.project %}
+        {% assign project = site.data.publications.projects | where: "project", work.project | first %}
+      {% endif %}
       {% assign body_record = site.data.publications.bodies_of_work[work.primary_body] %}
       {% for edition in work.editions %}
         {% assign edition_page = site.html_pages | where: "permalink", edition.url | first %}
@@ -148,7 +152,7 @@
                   {% endfor %}
                 {% else %}
                   {% for theme_id in work.themes limit: 4 %}
-                    <button class="timeline-tag-button" type="button" data-timeline-tag="{{ theme_id | escape }}">{{ theme_id }}</button>
+                    <button class="timeline-tag-button" type="button" data-timeline-tag="{{ site.data.publications.themes[theme_id].label | escape }}">{{ site.data.publications.themes[theme_id].label | escape }}</button>
                   {% endfor %}
                 {% endif %}
               </div>
@@ -172,7 +176,7 @@
   </div>
 
   <noscript>
-    <p class="timeline-noscript">JavaScript is required for filtering and sorting. The complete list is still listed above.</p>
+    <p class="timeline-noscript">JavaScript is required for filtering and sorting. All entries are listed above.</p>
   </noscript>
 </section>
 

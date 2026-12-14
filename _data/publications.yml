@@ -64,6 +64,25 @@ projects:
     editions:
       - {lang: en, label: English, title: FamilyLink, url: /work/projects/familylink}
 
+  - project: learning-circle
+    label: Learning Circle
+    content_type: project
+    themes: [learning-memory-language, leadership-identity-coordination]
+    editions:
+      - lang: en
+        label: English
+        title: Learning Circle
+        url: /work/leadership-learning/human-transformation/field-projects/learning-circle
+  - project: mastery-for-life
+    label: Mastery for Life
+    content_type: program
+    themes: [leadership-identity-coordination, philosophy-worldview]
+    editions:
+      - lang: fa
+        label: فارسی
+        title: چیرگی بر زندگی؛ سابقه و پرسش‌های یک برنامه
+        url: /work/leadership-learning/human-transformation/practice-programs/mastery-for-life
+
 works:
   - id: k2-llm-judge
     content_type: essay
