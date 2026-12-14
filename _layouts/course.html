@@ -14,7 +14,9 @@ layout: default
   {% endif %}
   <li><strong>محل برگزاری</strong> {{ page.course_venue | escape }}</li>
   <li><strong>برنامهٔ جلسات</strong> {{ page.course_calendar | escape }}</li>
-  {% if page.course_sessions and page.course_sessions != '...' %}
+  {% if page.course_schedule_note %}
+    <li>{{ page.course_schedule_note | escape }}</li>
+  {% elsif page.course_sessions and page.course_sessions != '...' %}
     <li><strong>تعداد جلسات در برنامه</strong> {{ page.course_sessions | escape }}</li>
   {% endif %}
 </ul>

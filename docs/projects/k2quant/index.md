@@ -5,6 +5,7 @@ parent: Projects
 nav_order: 1
 direction: ltr
 description: "Mohammad Bayat's company-building work in quantitative systems, software, artificial intelligence, and technical operations."
+project_start: "2010-05"
 permalink: /work/projects/k2quant
 ---
 

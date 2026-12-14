@@ -24,6 +24,10 @@ This section contains translations and adaptations of work written by other auth
 
 Translations related to learning technology are also collected in [Vocora Publications & Notes](/work/projects/vocora/publications). Older leadership translations and source material remain accessible through the [Human Transformation Source Library](/work/leadership-learning/human-transformation/source-library) and [Leadership Source Library](/work/leadership-learning/leadership/resources).
 
+## Translation in Progress
+
+[اصطلاحات تخصصی و اعمال گفتاری](/writing/essays/speech-acts) includes the [Persian preface](/writing/essays/speech-acts/preface) to John R. Searle’s *Speech Acts*. Only the preface is available here.
+
 ## Required Attribution
 
 Every page should identify:

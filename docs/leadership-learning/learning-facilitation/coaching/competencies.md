@@ -24,7 +24,7 @@ permalink: /work/leadership-learning/learning-facilitation/coaching/competencies
 </details>
 ---
 
-# الف) اصول بنیادین
+## الف) اصول بنیادین
 
 ## 1. اصول اخلاقی
 تعریف: اصول اخلاقی کوچینگ و استانداردها را درک می‌کند و آن‌ها را به صورتی سازگار به کار ‌می‌گیرد.

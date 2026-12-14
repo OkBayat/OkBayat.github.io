@@ -41,13 +41,13 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.13"
-      - name: Install CV generator dependencies
+      - name: Install publishing dependencies
         run: |
           if [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf ]; then
             sudo apt-get update
             sudo apt-get install --yes fonts-dejavu-core
           fi
-          python -m pip install --disable-pip-version-check "reportlab==5.0.0"
+          python -m pip install --disable-pip-version-check "reportlab==5.0.0" "pillow>=11,<14" "lxml>=5,<8"
       - name: Generate CV PDF
         run: python scripts/generate_cv_pdf.py
       - name: Setup Pages
@@ -58,6 +58,11 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Build social previews and verify discovery
+        run: |
+          python scripts/build_share_cards.py
+          python scripts/check_discovery.py
+          node scripts/test_search.js
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3

@@ -90,6 +90,16 @@ Do not add `has_children: true` to page front matter. The theme derives child re
 
 Parent pages with child pages already receive an automatically generated child-page table of contents from the theme. Do not add a manual `Explore` or `Table of Contents` section that repeats those links.
 
+### Search, related writing and link previews
+
+The Jekyll build creates a compact bilingual index. Add intentional synonyms in `_data/search_aliases.yml` using the canonical URL. Each searchable page appears once. Explore filters the publication registry and can forward an unmatched query to site search.
+
+Related Writing uses shared themes and project membership, with preference for the current language. Keep the registry accurate. The template excludes both editions of the current work.
+
+Use `project_start: "YYYY-MM"` for a verified founding month. Use `first_documented: YYYY-MM-DD` when only the earliest record is known. Keep `last_modified_date` for actual page edits.
+
+The publishing workflow generates 1200 × 630 preview cards for public pages. Set `image: /assets/images/your-file.jpg` in front matter to use a custom image. After a local Jekyll build, run `python scripts/build_share_cards.py`, `python scripts/check_discovery.py` and `node scripts/test_search.js`. Card generation uses DejaVu Sans, lxml and Pillow with RAQM.
+
 ## 3. The two-axis publication architecture
 
 The site organizes writing on two independent axes. They answer different questions and must not be collapsed into one hierarchy.
@@ -243,7 +253,7 @@ Projects documents work Mohammad founded, built, or directly led. Client organiz
 - **Vocora** is Mohammad's language-learning startup, founded in July 2026, focused on English learning and IELTS preparation. It is a proprietary product, not a public source-code contribution project. Official site: [vocora.ir](https://vocora.ir).
 - **Photora** is Mohammad's AI-assisted product-photography startup, founded in September 2026, focused on turning ordinary product photos into polished advertising and social-media images. Official site: [photora.ir](https://photora.ir).
 
-Mohammad serves as **Chief Technology Officer (CTO) and Leadership Facilitator at Gruccia**. Keep both roles in one employer entry in the CV and resume. July 2024 is the start of the facilitation role only. The CTO start date is unspecified. Regenerate the downloadable CV with `python scripts/generate_cv_pdf.py` after changing its source.
+Mohammad serves as **Chief Technology Officer (CTO) and Leadership Facilitator at Gruccia**. Keep both roles in one employer entry in the CV and resume. July 2024 is the start of the facilitation role only. The CTO role began in the second year of the collaboration. The exact month is unconfirmed. Keep the two descriptions separate. The current self-reported English level is B2-C1. Regenerate the downloadable CV with `python scripts/generate_cv_pdf.py` after changing its source.
 
 Present all three under **Companies & Startups** in Projects and include all three founding roles in professional profiles. Research informs Vocora's design; it is not the startup's primary identity. Keep startup overviews short and product-focused, without unsupported growth, learning-outcome, or image-quality claims.
 

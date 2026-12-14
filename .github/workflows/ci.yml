@@ -110,6 +110,12 @@ jobs:
         run: ruby scripts/validate_list_and_sidebar_styles.rb
       - name: Build Site
         run: bundle exec jekyll build
+      - name: Test social previews, fragment links and bilingual search
+        run: |
+          python3 -m pip install "pillow>=11,<14" "lxml>=5,<8"
+          python3 scripts/build_share_cards.py
+          python3 scripts/check_discovery.py
+          node scripts/test_search.js
       - name: Validate page languages and internal links
         run: node scripts/validate_site_integrity.js _site
       - name: Validate profile photos

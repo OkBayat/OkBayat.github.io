@@ -13,10 +13,19 @@
       ],
     }))
     const selected = {}
+    const siteSearch = document.getElementById("search-input")
+    const expandSearch = find("site-search")
+    expandSearch.addEventListener("click", () => {
+      document.getElementById("main-header").classList.add("nav-open")
+      siteSearch.value = search.value
+      siteSearch.focus()
+      siteSearch.dispatchEvent(new Event("input", { bubbles: true }))
+    })
     const normalize = (value) =>
       value
         .toLowerCase()
-        .replace(/ي/g, "ی")
+        .replace(/[يى]/g, "ی")
+        .replace(/[ـًٌٍَُِّْ]/g, "")
         .replace(/ك/g, "ک")
         .replace(/[\s\u200c]+/g, " ")
         .trim()
@@ -58,7 +67,12 @@
               item.dataset[name].split(" ").includes(selected[name])
           ) &&
           (language.value === "all" || item.dataset.lang === language.value) &&
-          searchable.get(item).includes(query)
+          (searchable.get(item).includes(query) ||
+            (/[آ-ی]/.test(query) &&
+              searchable
+                .get(item)
+                .replace(/ /g, "")
+                .includes(query.replace(/ /g, ""))))
       )
       // Prefer English when both editions match. Keep the alternate link in the card.
       const visible = new Map()
@@ -72,6 +86,7 @@
       find("result-count").textContent =
         visible.size + (visible.size === 1 ? " result" : " results")
       find("empty").hidden = visible.size !== 0
+      expandSearch.hidden = !siteSearch || !query
     }
 
     function update() {

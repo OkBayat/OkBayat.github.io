@@ -22,6 +22,8 @@ I write about building software and companies, leading teams and learning from e
 - [Leadership & Organizations](/writing/essays/topics/leadership-organizations) explores how people coordinate and make commitments.
 - [Learning & Change](/writing/essays/topics/learning-human-transformation) asks how learning carries into everyday life.
 
+For source texts on language, see [Speech Acts in translation](/writing/essays/speech-acts).
+
 ## All essays
 
 {% include canonical-work-list-en.html content_type="essay" %}

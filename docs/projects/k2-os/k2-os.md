@@ -6,6 +6,7 @@ parent: Projects
 nav_order: 4
 direction: ltr
 description: "A working project for documenting and organizing recurring business operations."
+first_documented: 2026-02-03
 permalink: /work/projects/k2-os
 ---
 

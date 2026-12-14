@@ -156,6 +156,8 @@ Vocora is developed as a proprietary product.
 
 **Current**
 
+I became CTO in my second year at Gruccia, adding responsibility for technology leadership to my ongoing work as a facilitator.
+
 #### Leadership Facilitator
 
 **July 2024 – Present**
@@ -273,4 +275,4 @@ Developed JavaScript libraries for stock-market data visualization and interacti
 
 - Iranian Azerbaijani Turkish — Native
 - Persian — Second language
-- English — B1-B2
+- English — B2-C1
