@@ -194,13 +194,13 @@ secondary_hubs = %w[
 ]
 
 secondary_hubs.each do |url|
-  if contains_href?(nav_html, url)
-    errors << "secondary publication hub must not appear in the global sidebar: #{url}"
+  unless contains_href?(nav_html, url)
+    errors << "secondary publication hub must appear in the global sidebar: #{url}"
   end
 end
 
 if errors.empty?
-  puts "Publication discovery validation passed: #{publication_urls.length} canonical editions absent from the sidebar and present in canonical indexes, #{bilingual_count} filename-paired bilingual works, #{secondary_hubs.length} secondary hubs hidden"
+  puts "Publication discovery validation passed: #{publication_urls.length} canonical editions absent from the sidebar and present in canonical indexes, #{bilingual_count} filename-paired bilingual works, #{secondary_hubs.length} secondary hubs visible"
   exit 0
 end
 

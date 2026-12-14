@@ -1,15 +1,13 @@
 {%- comment -%}
   Include as: {%- include_cached components/site_nav.html all=bool -%}
   Depends on: site.
-  Results in: cached HTML containing only pages that explicitly opt into the
-    primary navigation when `all` is nil or false; includes the complete page
-    tree when `all` is true so breadcrumbs and section indexes can resolve
-    hidden descendants.
+  Results in: a collapsible sidebar of hubs and section indexes, or the
+    complete tree for breadcrumbs and section indexes when all is true.
   Includes:
     components/nav/pages.html
   Overwrites:
     pages_top_size, collections_size, collection_entry,
-    collection_key, collection_value, collection, navigation_pages.
+    collection_key, collection_value, collection, navigation_pages, sidebar_parents, sidebar_children.
 {%- endcomment -%}
 
 <nav aria-label="Main" id="site-nav" class="site-nav">
@@ -18,6 +16,11 @@
   {% else %}
     {% assign navigation_pages = site.html_pages
           | where_exp:"item", "item.primary_nav == true" %}
+    {% assign sidebar_parents = navigation_pages | map: "title"
+          | push: "Projects" | push: "Leadership & Learning" %}
+    {% assign sidebar_children = site.html_pages
+          | where_exp: "item", "sidebar_parents contains item.parent or item.path contains 'docs/writing/essays/topics/'" %}
+    {% assign navigation_pages = navigation_pages | concat: sidebar_children %}
   {% endif %}
   {% assign pages_top_size = navigation_pages
         | where_exp:"item", "item.title != nil"
@@ -54,7 +57,7 @@
             <ul class="nav-list nav-category-list">
               <li class="nav-list-item">
                 {%- if collection.size > 0 -%}
-                <button class="nav-list-expander btn-reset" aria-label="Toggle collection {{ collection_value.name }}" aria-pressed="false">
+                <button class="nav-list-expander btn-reset" aria-label="Toggle collection {{ collection_value.name }}" aria-expanded="false">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
                 </button>
                 {%- endif -%}

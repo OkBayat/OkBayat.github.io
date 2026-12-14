@@ -78,9 +78,9 @@ Code is always rendered left-to-right, including inside Persian pages. Use inlin
 
 ### Keep navigation structured
 
-The global sidebar is an explicit allowlist. Only these six durable hubs set `primary_nav: true`: Home, About, Work, Research & Practice, Writing, and Contact. No article, note, project detail, concept page, course record, or secondary index may opt into the primary navigation.
+The sidebar has six top-level links. Only these six durable hubs set `primary_nav: true`: Home, About, Work, Research & Practice, Writing, and Contact. No article, note, project detail, concept page, course record, or secondary index may opt into the primary navigation.
 
-Detailed pages remain accessible through their canonical hub, topical indexes, internal links, the footer where appropriate, and search. The navigation renderer may build the complete page tree internally for breadcrumbs and section indexes, but that tree must not leak into the global sidebar.
+The sidebar expands to show the direct children of each hub, the next level under Projects and Leadership & Learning, and the five essay topic indexes. Use `nav_exclude: true` to omit a page. The title opens the page and the arrow toggles its children. Mobile opens one sibling branch at a time. Breadcrumbs and section indexes still use the full tree.
 
 Each section must have only one navigation page. Do not keep two pages with the same `title` and `permalink`.
 
@@ -162,7 +162,7 @@ The English file is the primary navigation row. The Persian file appears as its 
 
 Canonical URLs remain controlled by each page's `permalink`; renaming a source file to satisfy the bilingual filename convention must not change a stable public URL.
 
-Before merging a bilingual publication, inspect both generated pages and confirm one bilingual sidebar row, one `FA` link, no standalone Persian duplicate, and a complete breadcrumb chain in both languages.
+Before merging a bilingual publication, inspect both generated pages and confirm a complete breadcrumb chain in both languages. For visible indexes, verify one bilingual sidebar row with one `FA` link. Individual publications stay out of the sidebar.
 
 ### Controlled body-of-work identifiers
 
@@ -208,7 +208,7 @@ Writing
 Contact
 ```
 
-These are the only rows in the global sidebar. They are ordered with `nav_order` values 1–6 and marked with `primary_nav: true`.
+These are the only top-level rows in the global sidebar. They are ordered with `nav_order` values 1–6 and marked with `primary_nav: true`.
 
 Each hub provides the next layer of discovery:
 
@@ -218,7 +218,7 @@ Each hub provides the next layer of discovery:
 - **Writing** links Essays, Reading Notes, Translations, Podcast, and All Writing.
 - **Contact** links Schedule a Meeting.
 
-Articles, Research Notes, Reading Notes, concept pages, project details, and other secondary pages are deliberately absent from the global sidebar. The footer provides secondary discovery links to All Writing, Reading Notes, Translations, Podcast, Archive, rights and licensing, and public profiles. It does not contain a global language selector.
+Individual articles, research and reading notes, course records, and deeper project pages remain accessible through indexes and search. The footer provides secondary discovery links to All Writing, Reading Notes, Translations, Podcast, Archive, rights and licensing, and public profiles. It does not contain a global language selector.
 
 ### Why Research & Practice and Writing are separate
 

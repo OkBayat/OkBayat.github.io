@@ -35,7 +35,7 @@ def navigation_hrefs(html)
     exit 1
   end
 
-  nav_match[1].scan(/href=["']([^"']+)["']/i).flatten
+  nav_match[1].scan(/<a\b[^>]*\shref=["']([^"']+)["']/i).flatten
 end
 
 
@@ -85,16 +85,20 @@ normalized_hrefs = raw_hrefs.map { |href| normalize_internal_url(href) }
 
 expected_primary_urls = %w[/ /about /work /research-practice /writing /contact]
 
-unless normalized_hrefs == expected_primary_urls
-  warn "Primary navigation must contain exactly the six durable hubs"
-  warn "Expected: #{expected_primary_urls.join(' | ')}"
-  warn "Actual:   #{normalized_hrefs.join(' | ')}"
-  exit 1
+primary_urls = normalized_hrefs.select { |url| url.count("/") == 1 }
+unless primary_urls == expected_primary_urls
+  abort "Unexpected primary navigation: #{primary_urls.join(' | ')}"
 end
 
-if home_html.match?(/<nav\b[^>]*id=["']site-nav["'][^>]*>.*?\bnav-list-expander\b.*?<\/nav>/mi)
-  warn "Primary navigation must not render child-page expanders"
-  exit 1
+nav = home_html.match(/<nav\b[^>]*id=["']site-nav["'][^>]*>(.*?)<\/nav>/mi)[1]
+%w[/about /work /work/projects /work/leadership-learning /research-practice /writing /writing/essays /contact].each do |url|
+  unless nav.match?(%r{<button[^>]*nav-list-expander[^>]*aria-expanded="false"[^>]*>(?:(?!</button>).)*</button>\s*<a href="#{Regexp.escape(url)}/?"}mi)
+    abort "Missing disclosure for #{url}"
+  end
+end
+
+%w[/about/cv /work/projects/vocora /writing/essays/topics/artificial-intelligence /contact/calendar /writing/all-fa].each do |url|
+  abort "Expected one sidebar link to #{url}" unless normalized_hrefs.count(url) == 1
 end
 
 assert_page_links(
@@ -285,7 +289,6 @@ javascript = javascript_path.read(encoding: "UTF-8")
 %w[
   closeSiblingNavBranches
   syncBackToTopVisibility
-  primaryNavigationHref
 ].each do |marker|
   unless javascript.include?(marker)
     warn "Generated JavaScript is missing mobile-navigation behavior: #{marker}"
