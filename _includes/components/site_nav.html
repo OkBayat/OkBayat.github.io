@@ -7,7 +7,7 @@
     components/nav/pages.html
   Overwrites:
     pages_top_size, collections_size, collection_entry,
-    collection_key, collection_value, collection, navigation_pages, sidebar_parents, sidebar_children.
+    collection_key, collection_value, collection, navigation_pages, sidebar_parents, sidebar_children, essay_topics.
 {%- endcomment -%}
 
 <nav aria-label="Main" id="site-nav" class="site-nav">
@@ -19,8 +19,10 @@
     {% assign sidebar_parents = navigation_pages | map: "title"
           | push: "Projects" | push: "Leadership & Learning" %}
     {% assign sidebar_children = site.html_pages
-          | where_exp: "item", "sidebar_parents contains item.parent or item.path contains 'docs/writing/essays/topics/'" %}
-    {% assign navigation_pages = navigation_pages | concat: sidebar_children %}
+          | where_exp: "item", "sidebar_parents contains item.parent" %}
+    {% assign essay_topics = site.html_pages
+          | where_exp: "item", "item.path contains 'docs/writing/essays/topics/'" %}
+    {% assign navigation_pages = navigation_pages | concat: sidebar_children | concat: essay_topics %}
   {% endif %}
   {% assign pages_top_size = navigation_pages
         | where_exp:"item", "item.title != nil"
