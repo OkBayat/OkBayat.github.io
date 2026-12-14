@@ -548,7 +548,9 @@ for (const file of ["docs/about/cv.md", "docs/about/resume.md"]) {
     /\|/.test(gruccia[0]) ||
     !/July 2024 [-–] Present/.test(gruccia[0])
   ) {
-    errors.add(`${file}: keep both current roles in one Gruccia entry without Markdown table separators`)
+    errors.add(
+      `${file}: keep both current roles in one Gruccia entry without Markdown table separators`
+    )
   }
 }
 if (!/July 2026 [-–] Present/.test(vocora?.body || "")) {
