@@ -7,6 +7,7 @@ direction: rtl
 lang: fa
 locale: fa_IR
 author: Mohammad Bayat
+date: 2025-03-11
 permalink: /research-practice/notes/journaling
 categories:
   - research

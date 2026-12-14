@@ -3,6 +3,7 @@ layout: default
 title: برای-خود-کشف-کردن
 parent: Resources
 direction: rtl
+description: "نقش کشف شخصی در یادگیری و تفاوت میان دانستن یک مفهوم و تسلط بر آن در عمل."
 permalink: /work/leadership-learning/leadership/resources/discover-for-yourself
 ---
 

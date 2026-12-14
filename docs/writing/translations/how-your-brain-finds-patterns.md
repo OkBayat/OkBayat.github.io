@@ -9,6 +9,7 @@ locale: fa_IR
 author: Cindy Blanco, Ph.D.
 translator: Mohammad Bayat
 project: vocora
+date: 2025-01-19
 permalink: /writing/essays/how-your-brain-finds-patterns
 categories:
   - writing

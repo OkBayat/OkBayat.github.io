@@ -3,6 +3,7 @@ layout: default
 title: تبدیل خطا به پیشرفت
 parent: Resources
 direction: rtl
+description: "چگونه می‌توان اشتباه را بررسی کرد و از تجربهٔ آن برای تغییر اقدام بعدی آموخت؟"
 permalink: /work/leadership-learning/leadership/resources/turn-mistakes-into-progress
 ---
 

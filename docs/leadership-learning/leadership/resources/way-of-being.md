@@ -3,6 +3,7 @@ layout: default
 title: شیوه‌ی بودن
 parent: Resources
 direction: rtl
+description: "شیوهٔ بودن در یک موقعیت چه نسبتی با تجربهٔ درونی، گفتار و رفتار فرد دارد؟"
 permalink: /work/leadership-learning/leadership/resources/way-of-being
 ---
 

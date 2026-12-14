@@ -1,12 +1,16 @@
 ---
 layout: course
 direction: rtl
+lang: fa
+locale: fa_IR
+description: "سابقهٔ دوره‌ی اول مدل جدید عملکرد با محمد بیات، برگزارشده در پلتفرم زوم به صورت آنلاین؛ برنامهٔ جلسات، هدف دوره و محتوای آموزشی."
 permalink: /work/leadership-learning/courses/1st-performance
 nav_order: 30
 parent: Courses
 title: دوره‌ی اول مدل جدید عملکرد
-summary: پایان دوره
+summary: برگزار شد
 course_state: end
+course_group: عملکرد
 course_title: دوره‌ی آنلاین مدل جدید عملکرد
 course_tuition: ۲ میلیون تومان
 course_promise: شما در حالی دوره را ترک می‌کنید که چیزی برای فکر کردن، تجربه‌ کردن، آزمایش کردن و امتحان کردن خودتان در اختیار دارید.

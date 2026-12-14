@@ -3,6 +3,7 @@ layout: default
 title: یکپارچگی
 parent: Resources
 direction: rtl
+description: "معرفی مدل مثبت یکپارچگی و پیوند میان کلام، قابلیت کارکرد و عملکرد در زندگی و سازمان."
 permalink: /work/leadership-learning/leadership/resources/integrity
 ---
 

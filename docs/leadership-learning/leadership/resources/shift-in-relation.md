@@ -3,6 +3,7 @@ layout: default
 title: تحول در روابط
 parent: Resources
 direction: rtl
+description: "بررسی نقش برداشت‌های شخصی و شیوهٔ گفت‌وگو در تغییر رابطه با دیگران."
 permalink: /work/leadership-learning/leadership/resources/shift-in-relation
 ---
 

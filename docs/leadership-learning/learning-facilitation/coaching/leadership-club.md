@@ -3,6 +3,7 @@ layout: default
 title: Leadership Club
 parent: Coaching
 direction: rtl
+description: "تجربهٔ محمد بیات در برگزاری دوره‌های راهبری و شکل‌گیری ایدهٔ باشگاه راهبری."
 permalink: /work/leadership-learning/learning-facilitation/coaching/leadership-learning/leadership-club
 ---
 

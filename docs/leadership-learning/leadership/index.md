@@ -18,7 +18,7 @@ This section preserves several years of programs, coaching material, translation
 
 ### [Leadership Programs](/work/leadership-learning/courses)
 
-An archive of facilitated programs and historical course pages. Program history and participant accounts are separated from claims of efficacy and current enrollment.
+A history of completed courses and facilitated programs. Registration is closed. Program history and participant accounts are separated from claims of efficacy and current enrollment.
 
 ### [Leadership Source Library](/work/leadership-learning/leadership/resources)
 

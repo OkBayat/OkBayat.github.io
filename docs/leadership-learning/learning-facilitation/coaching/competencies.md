@@ -4,6 +4,7 @@ title: صلاحیت‌ها
 parent: Coaching
 nav_order: 1
 direction: rtl
+description: "مرور صلاحیت‌های اصلی کوچینگ و رفتارهایی که ارزیابان ICF در گفت‌وگوهای کوچینگ بررسی می‌کنند."
 permalink: /work/leadership-learning/learning-facilitation/coaching/competencies
 ---
 

@@ -3,6 +3,7 @@ layout: default
 title: تغییر الگوی رفتاری
 parent: Resources
 direction: rtl
+description: "چرا بعضی الگوهای رفتاری در موقعیت‌های مشابه تکرار می‌شوند و چه چیزی امکان تغییر را فراهم می‌کند؟"
 permalink: /work/leadership-learning/leadership/resources/behavioral-change
 ---
 

@@ -4,7 +4,7 @@ title: Resume
 parent: About
 nav_order: 6
 direction: ltr
-description: "Mohammad Bayat’s experience as founder of K2Quant, Vocora, and Photora, alongside his work as CTO and Leadership Facilitator at Gruccia, software engineering, coaching, facilitation, and social-impact work."
+description: "Mohammad Bayat’s experience as founder of K2Quant and Vocora, alongside his work as CTO and Leadership Facilitator at Gruccia, software engineering, coaching, facilitation, and social-impact work."
 last_modified_date: 2026-12-14
 permalink: /about/resume
 ---
@@ -14,7 +14,7 @@ permalink: /about/resume
 
 Founder, Software Engineer, and Leadership Facilitator with more than 16 years of experience building web, market, quantitative, and organizational systems.
 
-I am the founder of [K2Quant](/work/projects/k2quant), [Vocora](/work/projects/vocora), and [Photora](/work/projects/photora), building businesses in quantitative technology, language learning, and AI-assisted product photography. I also serve as CTO and Leadership Facilitator at Gruccia. Alongside this work, my [Human Transformation](/work/leadership-learning/human-transformation) inquiry focuses on reflective practice, leadership, and durable change through [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle), facilitated programs, and organizational practice. My longer project history also includes [FamilyLink](/work/projects/familylink), a family-support initiative that is currently paused.
+I am the founder of [K2Quant](/work/projects/k2quant) and [Vocora](/work/projects/vocora), building businesses in quantitative technology and language learning. I also serve as CTO and Leadership Facilitator at Gruccia. Alongside this work, my [Human Transformation](/work/leadership-learning/human-transformation) inquiry focuses on reflective practice, leadership, and durable change through [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle), facilitated programs, and organizational practice. My longer project history also includes [FamilyLink](/work/projects/familylink), a family-support initiative that is currently paused.
 
 For a concise professional and academic-facing document, see the [Curriculum Vitae](/about/cv).
 
@@ -147,22 +147,6 @@ My language-learning startup, focused on English learning and IELTS preparation.
 Vocora is developed as a proprietary product.
 
 [Startup overview](/work/projects/vocora) · [Visit Vocora](https://vocora.ir)
-
----
-
-### Photora
-
-**September 2026 – Present**
-
-#### Founder and Software Engineer
-
-My AI-assisted product-photography startup, focused on turning ordinary product photos into polished advertising and social-media images.
-
-- Lead product direction, software development, and the image-generation workflow.
-- Build the private upload-to-output experience, including account-based storage, generation history, and product-focused image rules.
-- Keep the source product's identity and visual details central to the generated output.
-
-[Startup overview](/work/projects/photora) · [Visit Photora](https://photora.ir)
 
 ---
 

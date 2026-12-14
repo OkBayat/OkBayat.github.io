@@ -3,6 +3,7 @@ layout: default
 title: آنچه با آن سروکار دارید
 parent: Resources
 direction: rtl
+description: "تمایز میان وضعیت پیش روی ما و برداشت‌هایی که بر نحوهٔ روبه‌رو شدن با آن اثر دارند."
 permalink: /work/leadership-learning/leadership/resources/what-you-are-dealing-with
 ---
 

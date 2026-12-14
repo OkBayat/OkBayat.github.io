@@ -3,6 +3,7 @@ layout: default
 title: برخی جنبه‌های آموزش est و روان‌شناسی فراشخصی
 parent: گفتگو‌های تحولی
 direction: rtl
+description: "متن ویرایش‌شدهٔ گفت‌وگویی دربارهٔ جنبه‌هایی از آموزش est و روان‌شناسی فراشخصی."
 permalink: /work/leadership-learning/leadership/resources/transformational-conversations/some-aspects-of-the-est-training-and-transpersonal-psychology
 ---
 

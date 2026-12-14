@@ -10,6 +10,7 @@ author: Mohammad Bayat
 last_modified_date: 2026-07-17
 status: working-note
 project: vocora
+date: 2025-09-14
 permalink: /research-practice/notes/hebbs-rule
 categories:
   - research

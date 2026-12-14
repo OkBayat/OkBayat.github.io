@@ -3,6 +3,7 @@ layout: article
 title: گوش دادن
 parent: Coaching
 direction: rtl
+description: "نقش گوش دادن در فهم تجربهٔ دیگران و شکل‌گیری ارتباط در گفت‌وگوهای روزمره و کوچینگ."
 permalink: /work/leadership-learning/learning-facilitation/coaching/listening
 ---
 

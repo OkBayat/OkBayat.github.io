@@ -3,6 +3,7 @@ layout: default
 title: چارچوب مرجع
 parent: Resources
 direction: rtl
+description: "چارچوب مرجع چیست و چگونه تجربه‌های گذشته به تفسیر امروز ما از رویدادها جهت می‌دهند؟"
 permalink: /work/leadership-learning/leadership/resources/frame-of-reference
 ---
 

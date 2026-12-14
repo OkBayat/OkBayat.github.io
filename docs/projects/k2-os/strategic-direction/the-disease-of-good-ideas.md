@@ -3,6 +3,7 @@ layout: default
 parent: Strategic Direction
 title: The Disease of Good Ideas
 nav_order: 1
+description: "How a growing list of good ideas can split a team's attention and make it harder to finish important work."
 permalink: /work/projects/k2-os/before-you-begin/strategic-direction/the-disease-of-good-ideas
 ---
 

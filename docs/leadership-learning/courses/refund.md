@@ -4,8 +4,11 @@ title: قوانین انصراف از دوره
 parent: Courses
 direction: rtl
 nav_order: 100
+description: "شرایط انصراف و بازپرداخت شهریه در دوره‌های برگزارشده بر اساس زمان اعلام انصراف."
 permalink: /work/leadership-learning/courses/refund
 ---
+
+> این متن مربوط به دوره‌های پایان‌یافته است. ثبت‌نام و پرداخت برای این دوره‌ها بسته است.
 
 ### قوانین انصراف از دوره
 

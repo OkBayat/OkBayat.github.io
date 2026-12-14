@@ -4,6 +4,7 @@ title: فصل اول
 summary: ساختار انتخاب
 parent: ساختار جادو
 nav_order: 1
+description: "فصل اول ساختار جادو دربارهٔ ساختار انتخاب، محدودیت‌های ادراک و فرایندهای تعمیم، حذف و تحریف."
 permalink: /writing/translations/the-structure-of-magic/chapter-1
 direction: rtl
 lang: fa

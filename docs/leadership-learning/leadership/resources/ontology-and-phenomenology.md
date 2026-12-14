@@ -3,6 +3,7 @@ layout: default
 title: هستی شناسی و پدیدار شناسی
 parent: Resources
 direction: rtl
+description: "معرفی هستی‌شناسی و پدیدارشناسی و تفاوت پرسش‌های آن‌ها دربارهٔ بودن و تجربهٔ زیسته."
 permalink: /work/leadership-learning/leadership/resources/ontology-and-phenomenology
 ---
 

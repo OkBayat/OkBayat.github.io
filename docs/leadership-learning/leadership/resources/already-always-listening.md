@@ -3,6 +3,7 @@ layout: default
 title: گوش‌دادن ازقبل-همیشه
 parent: Resources
 direction: rtl
+description: "پیش‌فرض‌ها و تجربه‌های قبلی چگونه بر شنیدن حرف دیگران پیش از شروع گفت‌وگو اثر می‌گذارند؟"
 permalink: /work/leadership-learning/leadership/resources/already-always-listening
 ---
 

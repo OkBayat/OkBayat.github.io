@@ -3,6 +3,7 @@ layout: default
 title: بدیهیات کرخت شده
 parent: Resources
 direction: rtl
+description: "بررسی فرض‌هایی که چنان بدیهی به نظر می‌رسند که دیگر دربارهٔ آن‌ها پرسشی نمی‌کنیم."
 permalink: /work/leadership-learning/leadership/resources/tranquilized-obviousness
 ---
 

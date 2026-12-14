@@ -3,6 +3,7 @@ layout: default
 parent: K2 OS
 title: Before You Begin
 nav_order: 1
+description: "Why working harder can leave a team stuck, and where to start when reviewing how a business operates."
 permalink: /work/projects/k2-os/before-you-begin
 ---
 

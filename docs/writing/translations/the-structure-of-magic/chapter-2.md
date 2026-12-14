@@ -4,6 +4,7 @@ title: فصل دوم
 summary: ساختار زبان
 parent: ساختار جادو
 nav_order: 2
+description: "فصل دوم ساختار جادو دربارهٔ ساختار زبان و نحوهٔ بازنمایی تجربه در گفتار."
 permalink: /writing/translations/the-structure-of-magic/chapter-2
 direction: rtl
 lang: fa

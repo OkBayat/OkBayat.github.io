@@ -11,6 +11,7 @@ parent: Translations
 direction: rtl
 lang: fa
 locale: fa_IR
+date: 2024-10-27
 permalink: /writing/translations/the-structure-of-magic
 ---
 

@@ -3,6 +3,7 @@ layout: default
 title: مدل جدید عملکرد - خلاصه
 parent: Resources
 direction: rtl
+description: "خلاصهٔ سخنرانی مدل جدید عملکرد دربارهٔ معنای عملکرد و نقش بافت موقعیت در رفتار انسان."
 permalink: /work/leadership-learning/leadership/resources/new-model-of-performance-summary
 ---
 

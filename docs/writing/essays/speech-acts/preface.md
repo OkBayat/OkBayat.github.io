@@ -3,6 +3,7 @@ layout: default
 title: مقدمه
 parent: اصطلاحات تخصصی
 nav_order: 1
+description: "مقدمهٔ کتاب اعمال گفتاری دربارهٔ نقش جی. ال. آستین، پی. اف. استروسن و دیگر همکاران در شکل‌گیری اثر."
 permalink: /writing/essays/speech-acts/preface
 direction: rtl
 lang: fa

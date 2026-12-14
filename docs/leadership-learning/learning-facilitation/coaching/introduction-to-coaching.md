@@ -4,6 +4,7 @@ title: معرفی کوچینگ
 parent: Coaching
 nav_order: 2
 direction: rtl
+description: "کوچینگ چیست و کوچ چگونه از طریق گفت‌وگو و پرسش به یادگیری مراجع کمک می‌کند؟"
 permalink: /work/leadership-learning/learning-facilitation/coaching/introduction-to-coaching
 ---
 
