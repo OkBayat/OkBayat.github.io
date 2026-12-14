@@ -21,8 +21,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "essay" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-- {% include publication-link.html work=work %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -32,8 +31,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "research-note" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-- {% include publication-link.html work=work %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -41,8 +39,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "reading-note" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-- {% include publication-link.html work=work %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -50,8 +47,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "translation" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-- {% include publication-link.html work=work %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
