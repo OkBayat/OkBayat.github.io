@@ -16,7 +16,7 @@ fragments = []
 recommendations = 0
 for url in paths:
     target = root / url.lstrip("/")
-    page = target / "index.html" if target.is_dir() else Path(str(target) + ".html")
+    page = Path(str(target) + ".html") if Path(str(target) + ".html").is_file() else target / "index.html"
     tree = html.fromstring(page.read_text(encoding="utf-8"))
     ids[url] = set(tree.xpath("//*[@id]/@id"))
     edges[url] = set()

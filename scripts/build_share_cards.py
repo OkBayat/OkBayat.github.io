@@ -93,7 +93,7 @@ def build(root):
     for doc in index["docs"]:
         path = doc["url"]
         target = root / path.lstrip("/")
-        page = target / "index.html" if target.is_dir() else Path(str(target) + ".html")
+        page = Path(str(target) + ".html") if Path(str(target) + ".html").is_file() else target / "index.html"
         tree = html.fromstring(page.read_text(encoding="utf-8"))
         urls = tree.xpath('//meta[@property="og:image"]/@content')
         if len(urls) != 1:
