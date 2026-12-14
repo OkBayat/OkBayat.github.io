@@ -543,10 +543,11 @@ for (const file of ["docs/about/cv.md", "docs/about/resume.md"]) {
   }
   if (
     gruccia.length !== 1 ||
+    !/Chief Technology Officer \(CTO\)/.test(gruccia[0]) ||
     !/Leadership Facilitator/.test(gruccia[0]) ||
     !/July 2024 [-–] Present/.test(gruccia[0])
   ) {
-    errors.add(`${file}: keep one current Gruccia leadership facilitation role`)
+    errors.add(`${file}: keep both current roles in one Gruccia entry`)
   }
 }
 if (!/July 2026 [-–] Present/.test(vocora?.body || "")) {

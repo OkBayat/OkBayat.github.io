@@ -20,7 +20,7 @@ This is a discovery page, not a separate publication category. Each work remains
 
 ## Learning Across Changing Contexts
 
-### [What Remains When the Learning Space Disappears?](/writing/essays/what-remains-when-learning-space-disappears-en)
+### [What Remains When the Learning Space Disappears?](/writing/essays/what-remains-when-learning-space-disappears-en) <bdi dir="rtl" class="edition-link">(<a href="/writing/essays/what-remains-when-learning-space-disappears-fa" lang="fa" hreflang="fa" rel="alternate">نسخه‌ی فارسی</a>)</bdi>
 
 **Essay · Evidence-aware synthesis**
 
@@ -40,19 +40,19 @@ Documents a learning community organized around peer teaching, learner ownership
 
 ## Groups, Arts-Informed Inquiry, and Human Systems
 
-### [When Conversation Is Not Enough: How Art Can Make Group Dynamics Discussable](/research-practice/notes/art-groupwork-communication-en)
+### [When Conversation Is Not Enough: How Art Can Make Group Dynamics Discussable](/research-practice/notes/art-groupwork-communication-en) <bdi dir="rtl" class="edition-link">(<a href="/research-practice/notes/art-groupwork-communication" lang="fa" hreflang="fa" rel="alternate">نسخه‌ی فارسی</a>)</bdi>
 
 **Reading Note · Arts-based action research**
 
 Explores how artistic forms can make hidden conflict, power, fear, and dependence available for collective inquiry. It treats recurring difficulty as a pattern sustained within a group system rather than as a defect located in one person.
 
-### [What Are Learners Actually Committed To?](/research-practice/notes/commitment-context-learning-en)
+### [What Are Learners Actually Committed To?](/research-practice/notes/commitment-context-learning-en) <bdi dir="rtl" class="edition-link">(<a href="/research-practice/notes/commitment-context-learning-fa" lang="fa" hreflang="fa" rel="alternate">نسخه‌ی فارسی</a>)</bdi>
 
 **Research Note · Field-based inquiry**
 
 Asks how the actual object of a learner's commitment may organize attention, questions, help seeking, persistence, and coordination in project-based leadership education. It distinguishes commitment to a meaningful result from commitment to trying, planning, compliance, or appearing active.
 
-### [When the Question Changes, the Organization Changes](/writing/essays/when-the-question-changes-en)
+### [When the Question Changes, the Organization Changes](/writing/essays/when-the-question-changes-en) <bdi dir="rtl" class="edition-link">(<a href="/writing/essays/when-the-question-changes-fa" lang="fa" hreflang="fa" rel="alternate">نسخه‌ی فارسی</a>)</bdi>
 
 **Leadership Essay · Practice-based organizational inquiry**
 

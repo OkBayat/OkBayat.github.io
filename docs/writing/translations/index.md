@@ -18,7 +18,7 @@ This section contains translations and adaptations of work written by other auth
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "translation" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 

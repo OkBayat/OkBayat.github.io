@@ -151,7 +151,7 @@ Use query parameters such as `?type=research-note&project=vocora`, `?topic=softw
 
 ### Bilingual and multilingual works
 
-Persian and English editions of the same conceptual work belong under one registry entry. Each edition keeps its own URL, language metadata, title, and page content. Index pages display them as language choices for one work rather than as unrelated publications.
+Persian and English editions of the same conceptual work belong under one registry entry. Each edition keeps its own URL, language metadata, title, and page content. Render lists with `publication-link.html`. Show the title in the page language with a parenthesized link to the other edition, labeled `نسخه‌ی فارسی` or `English Version`. When only one edition exists, show its original linked title alone, with no language label. Keep alternate links together on one line. Explore All follows the selected edition’s language.
 
 The site does not maintain separate Persian and English versions of the entire navigation. A language switch appears only when a particular work has a real paired edition. Pages with one language remain independent and do not create a global language choice in the header or footer.
 
@@ -243,7 +243,7 @@ Projects documents work Mohammad founded, built, or directly led. Client organiz
 - **Vocora** is Mohammad's language-learning startup, founded in July 2026, focused on English learning and IELTS preparation. It is a proprietary product, not a public source-code contribution project. Official site: [vocora.ir](https://vocora.ir).
 - **Photora** is Mohammad's AI-assisted product-photography startup, founded in September 2026, focused on turning ordinary product photos into polished advertising and social-media images. Official site: [photora.ir](https://photora.ir).
 
-Mohammad also currently works as a **Leadership Facilitator at Gruccia**. Keep this role in both CV and resume, without duplicate experience entries; the existing start date is July 2024. Regenerate the downloadable CV with `python scripts/generate_cv_pdf.py` after changing its source.
+Mohammad serves as **Chief Technology Officer (CTO) and Leadership Facilitator at Gruccia**. Keep both roles in one employer entry in the CV and resume. July 2024 is the start of the facilitation role only. The CTO start date is unspecified. Regenerate the downloadable CV with `python scripts/generate_cv_pdf.py` after changing its source.
 
 Present all three under **Companies & Startups** in Projects and include all three founding roles in professional profiles. Research informs Vocora's design; it is not the startup's primary identity. Keep startup overviews short and product-focused, without unsupported growth, learning-outcome, or image-quality claims.
 

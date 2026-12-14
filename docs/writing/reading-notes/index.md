@@ -20,7 +20,7 @@ Their canonical home is based on source dependence. A note may inform both Build
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "reading-note" and work.primary_body == "building" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 
@@ -28,7 +28,7 @@ Their canonical home is based on source dependence. A note may inform both Build
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "reading-note" and work.primary_body == "human-transformation" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 

@@ -110,8 +110,8 @@ registry.fetch("works").each do |work|
   persian_url = normalize_url(front_matter(persian_path).fetch("permalink"))
 
   page_expectations = [
-    [english_url, persian_url, "FA", "fa"],
-    [persian_url, english_url, "EN", "en"]
+    [english_url, persian_url, "(نسخه‌ی فارسی)", "fa"],
+    [persian_url, english_url, "(English Version)", "en"]
   ]
 
   page_expectations.each do |current_url, counterpart_url, expected_label, expected_hreflang|

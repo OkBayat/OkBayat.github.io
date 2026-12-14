@@ -71,7 +71,7 @@ layout: table_wrappers
             {% endif %}
 
             {% if rendered_content contains "<h1" %}
-              {% capture article_heading_close_with_switch %}{{ article_language_switch }}</h1>{% endcapture %}
+              {% capture article_heading_close_with_switch %} {{ article_language_switch }}</h1>{% endcapture %}
               {% assign rendered_content = rendered_content | replace_first: "</h1>", article_heading_close_with_switch %}
             {% endif %}
           {% endif %}

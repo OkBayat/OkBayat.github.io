@@ -19,7 +19,7 @@ permalink: /work
 
 ## [Leadership & Facilitation](/work/leadership-learning)
 
-My work as a Leadership Facilitator at Gruccia informs how I think about learning, coordination, and responsibility. Explore my [leadership practice](/work/leadership-learning/leadership), [approach](/work/leadership-learning/perspective), [facilitation practice](/work/leadership-learning/learning-facilitation), [programs and field projects](/work/leadership-learning/human-transformation), and [course records](/work/leadership-learning/courses).
+My work as CTO and Leadership Facilitator at Gruccia informs how I think about learning, coordination, and responsibility. Explore my [leadership practice](/work/leadership-learning/leadership), [approach](/work/leadership-learning/perspective), [facilitation practice](/work/leadership-learning/learning-facilitation), [programs and field projects](/work/leadership-learning/human-transformation), and [course records](/work/leadership-learning/courses).
 
 ## [Other Projects](/work/projects/project-records)
 

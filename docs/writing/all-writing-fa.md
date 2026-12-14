@@ -21,10 +21,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "essay" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-{% assign persian_edition = work.editions | where: "lang", "fa" | first %}
-{% assign english_edition = work.editions | where: "lang", "en" | first %}
-- {% if persian_edition %}[{{ persian_edition.title }}]({{ persian_edition.url }}){% if english_edition %} { ([English Version]({{ english_edition.url }})) | ltr }{% endif %}{% elsif english_edition %}{ [{{ english_edition.title }}]({{ english_edition.url }}) (English Version) | ltr }{% endif %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -34,10 +31,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "research-note" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-{% assign persian_edition = work.editions | where: "lang", "fa" | first %}
-{% assign english_edition = work.editions | where: "lang", "en" | first %}
-- {% if persian_edition %}[{{ persian_edition.title }}]({{ persian_edition.url }}){% if english_edition %} { ([English Version]({{ english_edition.url }})) | ltr }{% endif %}{% elsif english_edition %}{ [{{ english_edition.title }}]({{ english_edition.url }}) (English Version) | ltr }{% endif %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -45,10 +39,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "reading-note" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-{% assign persian_edition = work.editions | where: "lang", "fa" | first %}
-{% assign english_edition = work.editions | where: "lang", "en" | first %}
-- {% if persian_edition %}[{{ persian_edition.title }}]({{ persian_edition.url }}){% if english_edition %} { ([English Version]({{ english_edition.url }})) | ltr }{% endif %}{% elsif english_edition %}{ [{{ english_edition.title }}]({{ english_edition.url }}) (English Version) | ltr }{% endif %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 
@@ -56,10 +47,7 @@ permalink: /writing/all-fa
 
 {% for work in site.data.publications.works %}
 {% if work.content_type == "translation" %}
-{% assign localized_summary = site.data.publications_fa.summaries[work.id] | default: work.summary %}
-{% assign persian_edition = work.editions | where: "lang", "fa" | first %}
-{% assign english_edition = work.editions | where: "lang", "en" | first %}
-- {% if persian_edition %}[{{ persian_edition.title }}]({{ persian_edition.url }}){% if english_edition %} { ([English Version]({{ english_edition.url }})) | ltr }{% endif %}{% elsif english_edition %}{ [{{ english_edition.title }}]({{ english_edition.url }}) (English Version) | ltr }{% endif %} — {{ localized_summary }}
+- {% include publication-link.html work=work %} — {% include publication-summary-fa.html work=work %}
 {% endif %}
 {% endfor %}
 

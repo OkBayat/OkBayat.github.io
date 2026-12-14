@@ -1,0 +1,13 @@
+{%- assign fa_summary = site.data.publications_fa.summaries[include.work.id] -%}
+{%- unless fa_summary -%}
+  {%- assign fa_edition = include.work.editions | where: "lang", "fa" | first -%}
+  {%- if fa_edition -%}
+    {%- assign fa_source = site.html_pages | where: "permalink", fa_edition.url | first -%}
+    {%- assign fa_summary = fa_source.description -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- if fa_summary -%}
+  {{- fa_summary -}}
+{%- else -%}
+  <bdi lang="en" dir="ltr">{{ include.work.summary | escape }}</bdi>
+{%- endif -%}
