@@ -371,12 +371,21 @@
   }
 }
 
+.edition-link,
 .article-language-switch {
-  direction: ltr;
+  font-weight: 400;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+.edition-link {
+  font-size: min(1em, 1rem);
+}
+
+.article-language-switch {
   font-size: 1rem;
   unicode-bidi: isolate;
   vertical-align: baseline;
-  white-space: nowrap;
 }
 
 .profile-photo-link {
@@ -743,6 +752,7 @@
 }
 
 .home-writing-card {
+  position: relative;
   display: grid;
   grid-template-columns: 2.5rem minmax(0, 1fr) auto;
   gap: $sp-4;
@@ -788,6 +798,21 @@
   font-weight: 650;
   line-height: 1.35;
   transition: color 160ms ease;
+}
+
+.home-writing-title .publication-title {
+  color: inherit;
+
+  &::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+  }
+}
+
+.home-writing-title .edition-link {
+  position: relative;
+  z-index: 1;
 }
 
 .home-writing-summary {

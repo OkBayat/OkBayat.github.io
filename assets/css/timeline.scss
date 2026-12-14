@@ -424,8 +424,7 @@ html[data-theme="dark"] .timeline-entry-card:hover {
   margin-bottom: 0.625rem;
 }
 
-.timeline-type-label,
-.timeline-language-label {
+.timeline-type-label {
   display: inline-flex;
   align-items: center;
   min-height: 1.4375rem;
@@ -442,11 +441,6 @@ html[data-theme="dark"] .timeline-entry-card:hover {
   background: var(--timeline-accent-soft);
 }
 
-.timeline-language-label {
-  color: var(--timeline-muted);
-  background: var(--timeline-surface);
-  border: 1px solid var(--timeline-border);
-}
 
 .timeline-thread-label {
   margin-left: auto;
@@ -738,9 +732,8 @@ html[data-theme="dark"] .timeline-entry-card:hover {
   }
 }
 
-.timeline-alternate {
-  flex: none;
-  font-size: 0.875rem;
+.timeline-entry-title .edition-link a {
+  color: var(--timeline-accent-dark);
 }
 
 

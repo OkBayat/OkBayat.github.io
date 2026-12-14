@@ -5,13 +5,13 @@ parent: About
 nav_order: 2
 direction: ltr
 description: "How Mohammad Bayat's work in K2Quant, Vocora, Photora, Gruccia, software, leadership, and human learning developed."
-last_modified_date: 2026-09-30
+last_modified_date: 2026-12-14
 permalink: /about/professional-journey
 ---
 
 # Professional Journey
 
-{ Last updated September 30, 2026 | sub }
+{ Last updated December 14, 2026 | sub }
 
 My professional journey has developed through two connected forms of work: building software, quantitative systems, projects, and organizations; and examining how people learn, coordinate, perform, and change.
 
@@ -21,7 +21,7 @@ As the technical systems and organization grew, questions about communication, r
 
 That path also includes [FamilyLink](/work/projects/familylink), a long-running social-impact initiative that is now paused. In July 2026, I founded [Vocora](/work/projects/vocora), my language-learning startup focused on English learning and IELTS preparation. In September 2026, I founded [Photora](/work/projects/photora), an AI-assisted product-photography startup focused on advertising and social-media images for products.
 
-I also currently work as a Leadership Facilitator at Gruccia, a role I have held since July 2024, supporting leadership practice, team coordination, and organizational communication.
+I also serve as CTO and Leadership Facilitator at Gruccia. I started facilitating leadership there in July 2024, supporting team coordination and organizational communication.
 
 Today, these experiences inform an independent [Research & Practice](/research-practice) portfolio. The portfolio does not treat professional observation as academic proof. It distinguishes published work, evidence type, uncertainty, and ethical boundaries.
 

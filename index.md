@@ -3,7 +3,7 @@ title: Home
 layout: home
 nav_order: 1
 primary_nav: true
-description: "Mohammad Bayat, founder of K2Quant, Vocora, and Photora, builds quantitative technology, language-learning, and AI-assisted product-photography products and works as a Leadership Facilitator at Gruccia."
+description: "Mohammad Bayat, founder of K2Quant, Vocora, and Photora, builds quantitative technology, language-learning, and AI-assisted product-photography products and works as CTO and Leadership Facilitator at Gruccia."
 permalink: /
 has_toc: false
 ---
@@ -14,7 +14,7 @@ has_toc: false
       <p class="home-eyebrow">Systems · Organizations · Human Learning</p>
       <h1 id="home-title" class="home-hero-title">Mohammad Bayat</h1>
       <p class="home-hero-role">Founder, Software Engineer, and Leadership Facilitator</p>
-      <p class="home-hero-intro">I’m the founder of K2Quant, Vocora, and Photora. I build software products and businesses in quantitative technology, language learning, and AI-assisted product photography. I also work as a Leadership Facilitator at Gruccia. Alongside that work, I study how people learn, reflect, coordinate, and carry change across contexts.</p>
+      <p class="home-hero-intro">I’m the founder of K2Quant, Vocora, and Photora. I build software products and businesses in quantitative technology, language learning, and AI-assisted product photography. I serve as CTO and Leadership Facilitator at Gruccia. Alongside that work, I study how people learn, reflect, coordinate, and carry change across contexts.</p>
       <p class="home-hero-summary">This site brings those two bodies of work together through selected projects, practice records, and writing.</p>
       <nav class="home-hero-links" aria-label="About Mohammad Bayat">
         <a class="home-button home-button-primary" href="/work">Explore my work</a>
@@ -95,33 +95,33 @@ has_toc: false
       <a class="home-section-link" href="/writing/explore">Explore all writing <span aria-hidden="true">&rarr;</span></a>
     </header>
     <div class="home-writing-list">
-      <a class="home-writing-card" href="/writing/essays/phase-oriented-agent-skills-en">
+      <div class="home-writing-card">
         <span class="home-writing-index" aria-hidden="true">01</span>
         <span class="home-writing-copy">
           <span class="home-card-label">Software & Agentic Systems</span>
-          <span class="home-writing-title">Designing Large Agent Skills as Deterministic, Phase-Oriented Systems</span>
+          <span class="home-writing-title">{% include publication-link.html id="phase-oriented-agent-skills" title="Designing Large Agent Skills as Deterministic, Phase-Oriented Systems" %}</span>
           <span class="home-writing-summary">A reference architecture for explicit phases, lazy-loaded context, controlled side effects, and reliable resumable execution.</span>
         </span>
         <span class="home-writing-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="home-writing-card" href="/writing/essays/what-remains-when-learning-space-disappears-en">
+      </div>
+      <div class="home-writing-card">
         <span class="home-writing-index" aria-hidden="true">02</span>
         <span class="home-writing-copy">
           <span class="home-card-label">Learning & Human Transformation</span>
-          <span class="home-writing-title">What Remains When the Learning Space Disappears?</span>
+          <span class="home-writing-title">{% include publication-link.html id="what-remains-when-learning-space-disappears" title="What Remains When the Learning Space Disappears?" %}</span>
           <span class="home-writing-summary">An inquiry into temporary performance, durable learning, transfer, and what people may carry into new groups and contexts.</span>
         </span>
         <span class="home-writing-arrow" aria-hidden="true">&rarr;</span>
-      </a>
-      <a class="home-writing-card" href="/writing/essays/when-the-question-changes-en">
+      </div>
+      <div class="home-writing-card">
         <span class="home-writing-index" aria-hidden="true">03</span>
         <span class="home-writing-copy">
           <span class="home-card-label">Leadership & Organizations</span>
-          <span class="home-writing-title">When the Question Changes, the Organization Changes</span>
+          <span class="home-writing-title">{% include publication-link.html id="when-the-question-changes" title="When the Question Changes, the Organization Changes" %}</span>
           <span class="home-writing-summary">How a shift in worldview and leadership inquiry can reveal new possibilities, strengthen learning, and shape different business models.</span>
         </span>
         <span class="home-writing-arrow" aria-hidden="true">&rarr;</span>
-      </a>
+      </div>
     </div>
   </section>
 

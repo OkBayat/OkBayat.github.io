@@ -2,6 +2,7 @@
 # frozen_string_literal: true
 
 require "date"
+require "cgi"
 require "pathname"
 require "yaml"
 
@@ -134,6 +135,32 @@ works.each do |work|
     end
     unless contains_href?(all_writing_html, url)
       errors << "All Writing is missing #{work_id}: #{url}"
+    end
+  end
+end
+
+# One visible title per work in each index, including single-language works.
+{ "en" => "/writing/all", "fa" => "/writing/all-fa" }.each do |lang, route|
+  index = generated_page_path(SITE_DIR, route).read(encoding: "UTF-8")
+  rows = index.scan(/<a class="publication-title" href="([^"]+)"[^>]*>(.*?)<\/a>([^\n]*?)(?= — )/m)
+  works.each do |work|
+    next if work["content_type"] == "podcast" # listed separately with media records
+    editions = work.fetch("editions")
+    primary = editions.find { |entry| entry["lang"] == lang } || editions.first
+    alternate = (editions - [primary]).first
+    matches = rows.select { |url, _, _| normalize_url(url) == primary["url"] }
+    unless matches.size == 1 && CGI.unescapeHTML(matches.first[1]) == primary["title"]
+      errors << "#{route}: expected one localized title for #{work['id']}"
+      next
+    end
+    suffix = matches.first[2].strip
+    if alternate
+      label = lang == "en" ? "نسخه‌ی فارسی" : "English Version"
+      unless contains_href?(suffix, alternate["url"]) && suffix.gsub(/<[^>]+>/, "") == "(#{label})"
+        errors << "#{route}: missing alternate link for #{work['id']}"
+      end
+    elsif !suffix.empty?
+      errors << "#{route}: unexpected language label for #{work['id']}"
     end
   end
 end

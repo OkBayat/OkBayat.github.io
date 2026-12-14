@@ -28,7 +28,7 @@ K2Quant is the main company-building part of my work. It is where I develop and 
 
 {% for work in site.data.publications.works %}
 {% if work.project == "k2quant" %}
-- **{{ work.content_type | replace: "-", " " | capitalize }}:** {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- **{{ work.content_type | replace: "-", " " | capitalize }}:** {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 

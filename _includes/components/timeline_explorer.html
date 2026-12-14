@@ -113,6 +113,7 @@
         <article
           class="timeline-item"
           data-timeline-item
+          {% if work.editions.size == 2 and edition.lang == "fa" %}hidden{% endif %}
           data-date="{% if entry_date %}{{ entry_date | date: "%Y-%m-%d" }}{% else %}0000-00-00{% endif %}"
           data-work="{{ work.id | default: work.project | escape }}"
           data-project="{{ work.project | default: 'independent' | escape }}"
@@ -134,12 +135,11 @@
             <div class="timeline-entry-main">
               <div class="timeline-entry-meta">
                 <span class="timeline-type-label">{{ work.content_type | replace: "-", " " }}</span>
-                <span class="timeline-language-label">{{ edition.label }}</span>
                 {% if entry_thread and work.content_type != "project" %}<span class="timeline-thread-label">{{ entry_thread | replace: "-", " " }}</span>{% endif %}
               </div>
 
               <h2 class="timeline-entry-title" lang="{{ edition.lang }}" dir="{{ entry_direction }}">
-                <a href="{{ edition.url | relative_url }}">{{ edition.title | escape }}</a>
+                {% include publication-link.html work=work lang=edition.lang %}
               </h2>
               <p class="timeline-entry-summary" lang="{{ edition.lang }}" dir="{{ entry_direction }}">{{ entry_summary | escape }}</p>
             </div>
@@ -156,11 +156,6 @@
                   {% endfor %}
                 {% endif %}
               </div>
-              {% for other in work.editions %}
-                {% unless other.lang == edition.lang %}
-                  <a class="timeline-alternate" href="{{ other.url | relative_url }}" lang="{{ other.lang }}" hreflang="{{ other.lang }}">{{ other.label }}</a>
-                {% endunless %}
-              {% endfor %}
               <a class="timeline-entry-link" href="{{ edition.url | relative_url }}">
                 {% if edition.lang == "fa" %}مشاهده ←{% else %}Open →{% endif %}
               </a>

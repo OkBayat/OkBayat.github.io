@@ -92,7 +92,8 @@ def inline_markup(value: str) -> str:
 
     for match in link_pattern.finditer(value):
         parts.append(emphasis_markup(value[cursor : match.start()]))
-        label = emphasis_markup(match.group(1))
+        # The English PDF uses an English label for the linked Persian edition.
+        label = emphasis_markup("Persian version" if match.group(1) == "نسخه‌ی فارسی" else match.group(1))
         target = html.escape(absolute_url(match.group(2)), quote=True)
         parts.append(f'<link href="{target}" color="#5B43D6">{label}</link>')
         cursor = match.end()

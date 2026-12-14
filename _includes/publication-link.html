@@ -1,0 +1,18 @@
+{%- comment -%}
+  One title per work. Prefer the page language, or the requested Explore edition.
+  Optional id and title allow curated cards to use shorter titles.
+{%- endcomment -%}
+{%- assign listed_work = include.work -%}
+{%- if include.id -%}
+  {%- assign listed_work = site.data.publications.works | where: "id", include.id | first -%}
+{%- endif -%}
+{%- assign display_lang = include.lang | default: page.lang | default: "en" -%}
+{%- assign listed_primary = listed_work.editions | where: "lang", display_lang | first -%}
+{%- unless listed_primary -%}
+  {%- assign listed_primary = listed_work.editions | first -%}
+{%- endunless -%}
+{%- assign listed_other = nil -%}
+{%- if listed_work.editions.size == 2 -%}
+  {%- assign listed_other = listed_work.editions | where_exp: "entry", "entry.lang != listed_primary.lang" | first -%}
+{%- endif -%}
+<a class="publication-title" href="{{ listed_primary.url | relative_url }}" lang="{{ listed_primary.lang }}" dir="{% if listed_primary.lang == 'fa' %}rtl{% else %}ltr{% endif %}">{{ include.title | default: listed_primary.title | escape }}</a>{% if listed_other %} <bdi class="edition-link" dir="{% if listed_other.lang == 'fa' %}rtl{% else %}ltr{% endif %}">(<a href="{{ listed_other.url | relative_url }}" lang="{{ listed_other.lang }}" hreflang="{{ listed_other.lang }}" rel="alternate">{% if listed_other.lang == 'fa' %}نسخه‌ی فارسی{% else %}English Version{% endif %}</a>)</bdi>{% endif %}

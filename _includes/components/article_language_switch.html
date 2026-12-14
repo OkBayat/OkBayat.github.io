@@ -14,12 +14,12 @@
 
 {%- if article_language_page_suffix == "-en.md" -%}
   {%- assign article_language_counterpart_path = article_language_page_path | replace: "-en.md", "-fa.md" -%}
-  {%- assign article_language_label = "FA" -%}
+  {%- assign article_language_label = "(نسخه‌ی فارسی)" -%}
   {%- assign article_language_code = "fa" -%}
   {%- assign article_language_accessible_label = "Read the Persian version" -%}
 {%- elsif article_language_page_suffix == "-fa.md" -%}
   {%- assign article_language_counterpart_path = article_language_page_path | replace: "-fa.md", "-en.md" -%}
-  {%- assign article_language_label = "EN" -%}
+  {%- assign article_language_label = "(English Version)" -%}
   {%- assign article_language_code = "en" -%}
   {%- assign article_language_accessible_label = "مطالعهٔ نسخهٔ انگلیسی" -%}
 {%- endif -%}
@@ -31,6 +31,7 @@
       class="article-language-switch"
       href="{{ article_language_counterpart.url | relative_url }}"
       lang="{{ article_language_code }}"
+      dir="{% if article_language_code == 'fa' %}rtl{% else %}ltr{% endif %}"
       hreflang="{{ article_language_code }}"
       rel="alternate"
       aria-label="{{ article_language_accessible_label }}: {{ article_language_counterpart.title | escape }}"

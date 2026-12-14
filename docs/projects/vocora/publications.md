@@ -16,7 +16,7 @@ This page collects reading and design notes that inform Vocora, my language-lear
 
 {% for work in site.data.publications.works %}
 {% if work.project == "vocora" and work.content_type == "research-note" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 
@@ -24,7 +24,7 @@ This page collects reading and design notes that inform Vocora, my language-lear
 
 {% for work in site.data.publications.works %}
 {% if work.project == "vocora" and work.content_type == "translation" %}
-- {% for edition in work.editions %}[{{ edition.title }}]({{ edition.url }}){% if work.editions.size > 1 %} — {{ edition.label }}{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %} — {{ work.summary }}
+- {% include publication-link.html work=work %} — {{ work.summary }}
 {% endif %}
 {% endfor %}
 

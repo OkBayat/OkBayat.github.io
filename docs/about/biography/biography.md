@@ -4,7 +4,7 @@ title: Biography
 parent: About
 nav_order: 1
 direction: ltr
-description: "A short biography of Mohammad Bayat, founder of K2Quant, Vocora, and Photora, software engineer, systems builder, and Leadership Facilitator at Gruccia."
+description: "A short biography of Mohammad Bayat, founder of K2Quant, Vocora, and Photora, software engineer, systems builder, CTO and Leadership Facilitator at Gruccia."
 permalink: /about/biography
 ---
 
@@ -22,7 +22,7 @@ In September 2026, he founded [Photora](/work/projects/photora), an AI-assisted 
 
 Building K2Quant also changed the questions at the center of his work. As the company grew, problems of communication, responsibility, decision-making, and coordination became as important as problems of code and reliability. His experience has since included company-building, team leadership, organizational work, and the long-running [FamilyLink](/work/projects/familylink) social-impact initiative.
 
-Since approximately 2017–2018, he has studied and practiced leadership, coaching, facilitation, and group learning. He currently works as a Leadership Facilitator at Gruccia. He has worked with individuals, teams, managers, and large facilitated groups while developing projects such as [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle) and [Mastery for Life](/work/leadership-learning/human-transformation/practice-programs/mastery-for-life). Across these settings, he became increasingly interested in the difference between a powerful experience inside a supportive environment and a change that remains available after that environment is gone.
+Since approximately 2017–2018, he has studied and practiced leadership, coaching, facilitation, and group learning. He serves as CTO and Leadership Facilitator at Gruccia. He has worked with individuals, teams, managers, and large facilitated groups while developing projects such as [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle) and [Mastery for Life](/work/leadership-learning/human-transformation/practice-programs/mastery-for-life). Across these settings, he became increasingly interested in the difference between a powerful experience inside a supportive environment and a change that remains available after that environment is gone.
 
 This is now the central question of his [Human Transformation](/work/leadership-learning/human-transformation) inquiry: What happens to reflective practice, learning, and new ways of acting when people return to organizations or relationships that do not reinforce them? He is particularly interested in how learning persists, adapts, erodes, or can be reactivated across changing contexts.
 

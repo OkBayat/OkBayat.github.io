@@ -4,8 +4,8 @@ title: Resume
 parent: About
 nav_order: 6
 direction: ltr
-description: "Mohammad Bayat’s experience as founder of K2Quant, Vocora, and Photora, alongside his current Leadership Facilitator role at Gruccia, software engineering, coaching, facilitation, and social-impact work."
-last_modified_date: 2026-09-30
+description: "Mohammad Bayat’s experience as founder of K2Quant, Vocora, and Photora, alongside his work as CTO and Leadership Facilitator at Gruccia, software engineering, coaching, facilitation, and social-impact work."
+last_modified_date: 2026-12-14
 permalink: /about/resume
 ---
 
@@ -14,7 +14,7 @@ permalink: /about/resume
 
 Founder, Software Engineer, and Leadership Facilitator with more than 16 years of experience building web, market, quantitative, and organizational systems.
 
-I am the founder of [K2Quant](/work/projects/k2quant), [Vocora](/work/projects/vocora), and [Photora](/work/projects/photora), building businesses in quantitative technology, language learning, and AI-assisted product photography. I also currently work as a Leadership Facilitator at Gruccia. Alongside this work, my [Human Transformation](/work/leadership-learning/human-transformation) inquiry focuses on reflective practice, leadership, and durable change through [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle), facilitated programs, and organizational practice. My longer project history also includes [FamilyLink](/work/projects/familylink), a family-support initiative that is currently paused.
+I am the founder of [K2Quant](/work/projects/k2quant), [Vocora](/work/projects/vocora), and [Photora](/work/projects/photora), building businesses in quantitative technology, language learning, and AI-assisted product photography. I also serve as CTO and Leadership Facilitator at Gruccia. Alongside this work, my [Human Transformation](/work/leadership-learning/human-transformation) inquiry focuses on reflective practice, leadership, and durable change through [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle), facilitated programs, and organizational practice. My longer project history also includes [FamilyLink](/work/projects/familylink), a family-support initiative that is currently paused.
 
 For a concise professional and academic-facing document, see the [Curriculum Vitae](/about/cv).
 
@@ -168,9 +168,13 @@ My AI-assisted product-photography startup, focused on turning ordinary product 
 
 ### Gruccia
 
-**July 2024 – Present**
+#### Chief Technology Officer (CTO)
+
+**Current**
 
 #### Leadership Facilitator
+
+**July 2024 – Present**
 
 Work with the organization on employee well-being, leadership practice, team coordination, and sales strategy. The role includes structured conversations, feedback, and support for operating changes.
 
