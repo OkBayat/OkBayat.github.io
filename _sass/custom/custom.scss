@@ -209,10 +209,11 @@
     border-radius: 2px;
   }
 
-  .nav-list-link {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  .nav-list-item .nav-list-link {
+    padding-block: 0.4rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    white-space: normal;
   }
 
   .nav-list-language-link {

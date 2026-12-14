@@ -20,7 +20,7 @@ function collapseNavBranch(navItem) {
 
   var expanders = navItem.querySelectorAll(".nav-list-expander")
   for (var j = 0; j < expanders.length; j++) {
-    expanders[j].setAttribute("aria-pressed", "false")
+    expanders[j].setAttribute("aria-expanded", "false")
   }
 }
 
@@ -41,37 +41,6 @@ function closeSiblingNavBranches(navItem) {
       collapseNavBranch(sibling)
     }
   }
-}
-
-function primaryNavigationHref(pathname) {
-  if (pathname === "/") {
-    return "/"
-  }
-
-  if (pathname === "/about" || pathname.indexOf("/about/") === 0) {
-    return "/about"
-  }
-
-  if (pathname === "/work" || pathname.indexOf("/work/") === 0) {
-    return "/work"
-  }
-
-  if (
-    pathname === "/research-practice" ||
-    pathname.indexOf("/research-practice/") === 0
-  ) {
-    return "/research-practice"
-  }
-
-  if (pathname === "/writing" || pathname.indexOf("/writing/") === 0) {
-    return "/writing"
-  }
-
-  if (pathname === "/contact" || pathname.indexOf("/contact/") === 0) {
-    return "/contact"
-  }
-
-  return null
 }
 
 // Keep the mobile navigation compact: opening a branch closes its sibling
@@ -121,31 +90,34 @@ jtd.onReady(function () {
   syncBackToTopVisibility()
 })
 
-// Detailed pages are intentionally absent from the global menu. Keep visitors
-// oriented by activating the durable hub that owns the current route.
+// The theme opens exact matches. For an unlisted article, walk up the
+// canonical path to the closest visible section and open its ancestors.
 jtd.onReady(function () {
-  var pathname = document.location.pathname.replace(/\/+$/, "") || "/"
-  var hubHref = primaryNavigationHref(pathname)
+  var nav = document.getElementById("site-nav")
+  if (!nav) return
 
-  if (!hubHref) {
-    return
+  if (!nav.querySelector("a.active")) {
+    var path = document.location.pathname.replace(/\/+$/, "")
+    while (path.lastIndexOf("/") > 0) {
+      path = path.slice(0, path.lastIndexOf("/"))
+      var section = nav.querySelector('a[href="' + path + '"]')
+      if (!section) continue
+
+      section.classList.add("active")
+      var item = section.closest(".nav-list-item")
+      while (item) {
+        item.classList.add("active")
+        item = item.parentElement.closest(".nav-list-item")
+      }
+      break
+    }
   }
 
-  var hubLink = document.querySelector(
-    '#site-nav .nav-list-link[href="' + hubHref + '"]'
-  )
-
-  if (!hubLink) {
-    return
-  }
-
-  hubLink.classList.add("active")
-  if (
-    hubLink.parentNode &&
-    hubLink.parentNode.classList.contains("nav-list-item")
-  ) {
-    hubLink.parentNode.classList.add("active")
-  }
+  nav
+    .querySelectorAll(".nav-list-item.active > .nav-list-expander")
+    .forEach(function (button) {
+      button.setAttribute("aria-expanded", "true")
+    })
 })
 
 // When a language switch is the current URL, Just the Docs activates that

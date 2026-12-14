@@ -32,7 +32,7 @@ function initNav() {
     }
     if (target) {
       e.preventDefault();
-      target.ariaPressed = target.parentNode.classList.toggle('active');
+      target.setAttribute('aria-expanded', target.parentNode.classList.toggle('active'));
     }
   });
 
