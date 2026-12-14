@@ -18,9 +18,9 @@ This section documents facilitated programs as settings for practice and inquiry
 
 A record of the recurring program known in Persian as «چیرگی بر زندگی»: its purpose, questions, format, participant reports, evidence limits, and future documentation needs.
 
-## Related Practice Archive
+## Course History
 
-The existing [Leadership Programs archive](/work/leadership-learning/courses) preserves course pages and historical material. Individual cohort pages may refer to past dates and should not be interpreted as current registration pages unless they explicitly carry a current date and status.
+[Completed courses](/work/leadership-learning/courses) lists past cohorts, session schedules, and teaching materials. Registration is closed for all listed courses.
 
 ## Program Record Standard
 

@@ -3,6 +3,7 @@ layout: default
 title: پارادایم
 parent: Resources
 direction: rtl
+description: "پارادایم‌ها چگونه به باورها، فرض‌ها و الگوهای آشنای ما در زندگی و محیط کار شکل می‌دهند؟"
 permalink: /work/leadership-learning/leadership/resources/paradigm
 ---
 

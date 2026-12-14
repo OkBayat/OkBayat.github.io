@@ -3,6 +3,7 @@ layout: default
 title: ناسازگاری شناختی
 parent: Resources
 direction: rtl
+description: "ناسازگاری شناختی چگونه از تعارض میان باورها و رفتارها پدید می‌آید و چه اثری بر تصمیم‌ها دارد؟"
 permalink: /work/leadership-learning/leadership/resources/cognitive-dissonance
 ---
 

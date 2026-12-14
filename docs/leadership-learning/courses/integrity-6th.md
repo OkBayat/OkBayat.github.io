@@ -1,12 +1,16 @@
 ---
 layout: course
 direction: rtl
+lang: fa
+locale: fa_IR
+description: "سابقهٔ دوره‌ی ششم یکپارچگی با محمد بیات، برگزارشده در پلتفرم زوم به صورت آنلاین؛ برنامهٔ جلسات، هدف دوره و محتوای آموزشی."
 permalink: /work/leadership-learning/courses/6th-integrity
 nav_order: 15
 parent: Courses
 title: دوره‌ی ششم یکپارچگی
-summary: در حال برگزاری
+summary: برگزار شد
 course_state: end
+course_group: یکپارچگی
 course_support: Soroush_Rezaei78
 course_facilitator: سروش رضائی، استاد المپیاد ریاضی
 course_title: دوره‌ی آنلاین مدل جدید یکپارچگی

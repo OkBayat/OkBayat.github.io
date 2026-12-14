@@ -3,6 +3,7 @@ layout: default
 title: عملکرد بالا
 parent: Resources
 direction: rtl
+description: "بررسی پیش‌فرض‌های رایج دربارهٔ بهبود عملکرد فردی و سازمانی از منظر راهبری."
 permalink: /work/leadership-learning/leadership/resources/high-performance
 ---
 

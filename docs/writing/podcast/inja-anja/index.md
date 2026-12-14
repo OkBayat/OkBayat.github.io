@@ -9,6 +9,7 @@ lang: fa
 locale: fa_IR
 description: "پادکست اینجا-آنجا؛ گفت‌وگوهایی درباره جهان‌بینی، زبان، ادراک، یکپارچگی و پرسش‌های مربوط به تحول انسان."
 last_modified_date: 2026-07-17
+date: 2024-11-03
 permalink: /writing/podcast/inja-anja
 ---
 

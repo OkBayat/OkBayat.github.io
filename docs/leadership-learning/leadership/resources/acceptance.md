@@ -3,6 +3,7 @@ layout: default
 title: پذیرش
 parent: Resources
 direction: rtl
+description: "پذیرش واقعیت یک موقعیت و نقش تفسیرهای آموخته‌شده در مواجهه با آن."
 permalink: /work/leadership-learning/leadership/resources/acceptance
 ---
 

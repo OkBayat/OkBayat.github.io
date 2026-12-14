@@ -3,6 +3,7 @@ layout: default
 title: شکایت‌های ناگفته اما پایدار
 parent: Resources
 direction: rtl
+description: "روایتی دربارهٔ گلایه‌هایی که بیان نمی‌شوند و با گذشت زمان بر رابطه و رفتار اثر می‌گذارند."
 permalink: /work/leadership-learning/leadership/resources/unspoken-but-persistent-complaints
 ---
 

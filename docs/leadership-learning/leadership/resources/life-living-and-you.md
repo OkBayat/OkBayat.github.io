@@ -3,6 +3,7 @@ layout: default
 title: زندگی، زندگی کردن و شما
 parent: Resources
 direction: rtl
+description: "کاوشی در معنای زندگی، تجربهٔ زیستن و رابطهٔ هر فرد با زندگی خودش."
 permalink: /work/leadership-learning/leadership/resources/life-living-and-you
 ---
 

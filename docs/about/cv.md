@@ -7,7 +7,7 @@ nav_order: 5
 direction: ltr
 lang: en
 locale: en_US
-description: "Professional CV for Mohammad Bayat, founder of K2Quant, Vocora, and Photora, who serves as CTO and Leadership Facilitator at Gruccia."
+description: "Professional CV for Mohammad Bayat, founder of K2Quant and Vocora, who serves as CTO and Leadership Facilitator at Gruccia."
 last_modified_date: 2026-12-14
 permalink: /about/cv
 ---
@@ -20,7 +20,7 @@ Founder, Software Engineer, and Leadership Facilitator
 { Last updated December 14, 2026 | sub }
 
 <p class="cv-actions">
-  <a class="btn btn-primary" href="/assets/downloads/mohammad-bayat-cv.pdf?v=20261214" download>Download CV as PDF</a>
+  <a class="btn btn-primary" href="/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-2" download>Download CV as PDF</a>
   <a class="btn btn-outline" href="/about/resume">View detailed Resume</a>
 </p>
 
@@ -35,7 +35,7 @@ Founder, Software Engineer, and Leadership Facilitator
 
 ## Professional Profile
 
-Founder, software engineer, leadership facilitator, and coach with more than 16 years of programming experience and more than four years of professional coaching and consulting experience. Founder of [K2Quant](/work/projects/k2quant), [Vocora](/work/projects/vocora), and [Photora](/work/projects/photora), building businesses in quantitative technology, language learning, and AI-assisted product photography.
+Founder, software engineer, leadership facilitator, and coach with more than 16 years of programming experience and more than four years of professional coaching and consulting experience. Founder of [K2Quant](/work/projects/k2quant) and [Vocora](/work/projects/vocora), building businesses in quantitative technology and language learning.
 
 I serve as CTO and Leadership Facilitator at Gruccia. My work also includes approximately a decade of leadership-course involvement, group facilitation, learning-program design, and family-support work. Current independent inquiry examines reflective practice, durable learning, leadership, and what happens when people move from supportive learning environments into contexts that do not reinforce the same ways of thinking and acting.
 
@@ -92,18 +92,9 @@ I serve as CTO and Leadership Facilitator at Gruccia. My work also includes appr
 - Build Vocora, an English-learning and IELTS-preparation startup, developing its software and learning experience around structured lessons, language practice, and review.
 - Website: [vocora.ir](https://vocora.ir)
 
-### Photora — Founder and Software Engineer
-
-**September 2026 - Present**
-{: .cv-entry-meta }
-
-- Build Photora, an AI-assisted product-photography startup for turning ordinary product photos into polished advertising and social-media images.
-- Lead product direction, software development, and the image-generation workflow.
-- Website: [photora.ir](https://photora.ir)
-
 ### Gruccia — Chief Technology Officer (CTO) and Leadership Facilitator
 
-**CTO: Current | Leadership Facilitator: July 2024 - Present**
+**CTO: Current · Leadership Facilitator: July 2024 - Present**
 {: .cv-entry-meta }
 
 As Leadership Facilitator, I work with the team on leadership practice, employee well-being, coordination, communication, and sales strategy.
@@ -197,10 +188,6 @@ Quantitative-technology company-building and software work spanning market syste
 
 English-learning and IELTS-preparation startup focused on structured lessons, language practice, and review. [Visit Vocora](https://vocora.ir).
 
-### [Photora](/work/projects/photora)
-
-AI-assisted product-photography startup focused on turning ordinary product photos into advertising and social-media images. [Visit Photora](https://photora.ir).
-
 ### [Learning Circle](/work/leadership-learning/human-transformation/field-projects/learning-circle)
 
 Practice-based educational project about independent learning, peer teaching, group coordination, and facilitator withdrawal.
@@ -242,4 +229,4 @@ The work in this section is independent and practice-based. It is distinct from 
 
 The PDF edition contains the same professional, credential, project, and research-status distinctions as this page.
 
-[Download Mohammad Bayat's CV as PDF](/assets/downloads/mohammad-bayat-cv.pdf?v=20261214){: .btn .btn-primary download="mohammad-bayat-cv.pdf" }
+[Download Mohammad Bayat's CV as PDF](/assets/downloads/mohammad-bayat-cv.pdf?v=20261214-2){: .btn .btn-primary download="mohammad-bayat-cv.pdf" }

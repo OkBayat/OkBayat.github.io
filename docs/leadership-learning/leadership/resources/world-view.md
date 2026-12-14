@@ -3,6 +3,7 @@ layout: default
 title: جهان‌بینی
 parent: Resources
 direction: rtl
+description: "جهان‌بینی و تأثیر آن بر تفسیر رویدادهای روزمره، شناخت خود و رابطه با دیگران."
 permalink: /work/leadership-learning/leadership/resources/world-view
 ---
 

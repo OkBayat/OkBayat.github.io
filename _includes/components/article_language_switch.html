@@ -27,6 +27,10 @@
 {%- if article_language_counterpart_path -%}
   {%- assign article_language_counterpart = site.html_pages | where: "path", article_language_counterpart_path | first -%}
   {%- if article_language_counterpart -%}
+    {%- if include.metadata -%}
+      <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+      <link rel="alternate" hreflang="{{ article_language_code }}" href="{{ article_language_counterpart.url | absolute_url }}">
+    {%- else -%}
     <a
       class="article-language-switch"
       href="{{ article_language_counterpart.url | relative_url }}"
@@ -37,5 +41,6 @@
       aria-label="{{ article_language_accessible_label }}: {{ article_language_counterpart.title | escape }}"
       title="{{ article_language_accessible_label }}"
     >{{ article_language_label }}</a>
+    {%- endif -%}
   {%- endif -%}
 {%- endif -%}

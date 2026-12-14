@@ -4,6 +4,7 @@ title: پروژه‌ی راهبری
 parent: Courses
 direction: rtl
 nav_order: 5
+description: "نقش پروژهٔ راهبری در تمرین آموخته‌های دوره در یک موقعیت واقعی و پیگیری تعهدات فردی."
 permalink: /work/leadership-learning/courses/leadership-learning/leadership-project
 ---
 

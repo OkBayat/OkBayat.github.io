@@ -3,6 +3,7 @@ layout: default
 title: سکنی گزیدن در دنیا
 parent: Resources
 direction: rtl
+description: "بررسی مفهوم سکنی گزیدن در دنیا و ارتباط آن با نحوهٔ بودن و عمل کردن یک راهبر."
 permalink: /work/leadership-learning/leadership/resources/dwelling-in-a-world
 ---
 

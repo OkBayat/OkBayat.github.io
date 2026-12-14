@@ -3,6 +3,7 @@ layout: default
 title: اینجا و آنجا
 parent: Resources
 direction: rtl
+description: "تمرینی برای بررسی اینکه خود، دیگران و جهان پیرامون را کجا و چگونه تجربه می‌کنیم."
 permalink: /work/leadership-learning/leadership/resources/out-here
 ---
 

@@ -3,6 +3,7 @@ layout: default
 title: ایستادگی برای آینده
 parent: Resources
 direction: rtl
+description: "ایستادگی برای یک آینده چه معنایی دارد و چگونه خود را در تعهدات امروز نشان می‌دهد؟"
 permalink: /work/leadership-learning/leadership/resources/taking-a-stand-for-the-future
 ---
 

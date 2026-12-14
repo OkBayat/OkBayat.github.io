@@ -83,9 +83,6 @@ search:
 
 enable_copy_code_button: true
 
-mermaid:
-  version: "9.1.6"
-
 heading_anchors: true
 
 aux_links:

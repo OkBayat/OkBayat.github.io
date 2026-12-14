@@ -3,6 +3,7 @@ layout: default
 title: منشأ بودن
 parent: Resources
 direction: rtl
+description: "بررسی معنای منشأ بودن در یک موقعیت و نسبت آن با مسئولیت‌پذیری در راهبری."
 permalink: /work/leadership-learning/leadership/resources/cause-in-the-matter
 ---
 

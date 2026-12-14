@@ -3,6 +3,7 @@ layout: default
 title: عرصه‌ی روشنگاه
 parent: Resources
 direction: rtl
+description: "بررسی کاربردهای واژهٔ Clearing در متون دورهٔ راهبری و معنای عرصهٔ روشنگاه در هر کاربرد."
 permalink: /work/leadership-learning/leadership/resources/clearing
 ---
 

@@ -3,6 +3,7 @@ layout: article
 title: نکات گوش دادن
 parent: گوش دادن
 direction: rtl
+description: "نکته‌های عملی برای توجه به گوینده و تشخیص موانع گوش دادن در یک گفت‌وگو."
 permalink: /work/leadership-learning/learning-facilitation/coaching/listening/listening-tips
 ---
 

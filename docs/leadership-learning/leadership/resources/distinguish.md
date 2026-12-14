@@ -3,6 +3,7 @@ layout: default
 title: تمایز دادن
 parent: Resources
 direction: rtl
+description: "چگونه تمایز دادن جنبه‌های نادیدهٔ یک موقعیت می‌تواند انتخاب‌های تازه‌ای پیش روی ما بگذارد؟"
 permalink: /work/leadership-learning/leadership/resources/distinguish
 ---
 

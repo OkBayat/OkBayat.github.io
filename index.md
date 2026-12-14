@@ -14,8 +14,8 @@ has_toc: false
       <p class="home-eyebrow">Systems · Organizations · Human Learning</p>
       <h1 id="home-title" class="home-hero-title">Mohammad Bayat</h1>
       <p class="home-hero-role">Founder, Software Engineer, and Leadership Facilitator</p>
-      <p class="home-hero-intro">I’m the founder of K2Quant, Vocora, and Photora. I build software products and businesses in quantitative technology, language learning, and AI-assisted product photography. I serve as CTO and Leadership Facilitator at Gruccia. Alongside that work, I study how people learn, reflect, coordinate, and carry change across contexts.</p>
-      <p class="home-hero-summary">This site brings those two bodies of work together through selected projects, practice records, and writing.</p>
+      <p class="home-hero-intro">I founded K2Quant, Vocora, and Photora. At Gruccia, I work as both CTO and Leadership Facilitator. One question connects my work in software and leadership: what helps people put what they learn into practice?</p>
+      <p class="home-hero-summary">At Vocora, that means designing practice for words learners want to use in conversation. With teams, it means looking at what changes in everyday decisions after a workshop ends.</p>
       <nav class="home-hero-links" aria-label="About Mohammad Bayat">
         <a class="home-button home-button-primary" href="/work">Explore my work</a>
         <a class="home-button" href="/about/biography">Bio</a>

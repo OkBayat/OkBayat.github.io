@@ -3,6 +3,7 @@ layout: default
 title: تمایز بین فکر کردن و بودن
 parent: Resources
 direction: rtl
+description: "کاوشی در تفاوت میان تجربهٔ بودن و فکر کردن دربارهٔ آن در موقعیت‌های روزمره."
 permalink: /work/leadership-learning/leadership/resources/being-and-thinking
 ---
 

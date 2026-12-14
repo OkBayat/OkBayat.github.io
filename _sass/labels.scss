@@ -1,11 +1,7 @@
 // Labels (not the form kind)
 
-// this :not() prevents a style clash with Mermaid.js's
-// diagram labels, which also use .label
-// for more, see https://github.com/just-the-docs/just-the-docs/issues/1272
-// and the accompanying PR
-.label:not(g),
-.label-blue:not(g) {
+.label,
+.label-blue {
   display: inline-block;
   padding: 0.16em 0.56em;
   margin-right: $sp-2;
@@ -19,19 +15,19 @@
   @include fs-2;
 }
 
-.label-green:not(g) {
+.label-green {
   background-color: $green-200;
 }
 
-.label-purple:not(g) {
+.label-purple {
   background-color: $purple-100;
 }
 
-.label-red:not(g) {
+.label-red {
   background-color: $red-200;
 }
 
-.label-yellow:not(g) {
+.label-yellow {
   color: $grey-dk-200;
   background-color: $yellow-200;
 }

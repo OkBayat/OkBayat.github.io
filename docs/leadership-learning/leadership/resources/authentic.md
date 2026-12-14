@@ -3,6 +3,7 @@ layout: default
 title: اصالت
 parent: Resources
 direction: rtl
+description: "معنای اصالت در راهبری و پرسش از فاصلهٔ میان آنچه نشان می‌دهیم و آنچه تجربه می‌کنیم."
 permalink: /work/leadership-learning/leadership/resources/authentic
 ---
 

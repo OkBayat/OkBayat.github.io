@@ -3,6 +3,7 @@ layout: default
 title: اقدام
 parent: Resources
 direction: rtl
+description: "نقش اقدام در زندگی و رابطهٔ میان آنچه می‌خواهیم و آنچه در عمل انجام می‌دهیم."
 permalink: /work/leadership-learning/leadership/resources/taking-action
 ---
 

@@ -3,6 +3,7 @@ layout: default
 title: آینده
 parent: Resources
 direction: rtl
+description: "نقشی که تصور ما از آینده در انتخاب‌ها و اقدام‌های امروزمان به عنوان راهبر دارد."
 permalink: /work/leadership-learning/leadership/resources/future
 ---
 

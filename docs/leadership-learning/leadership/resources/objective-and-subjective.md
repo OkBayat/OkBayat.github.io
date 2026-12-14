@@ -3,6 +3,7 @@ layout: default
 title: درون‌آخته و برون‌آخته
 parent: Resources
 direction: rtl
+description: "بررسی تمایز درون‌آخته و برون‌آخته در توصیف تجربهٔ شخصی و جهان بیرون."
 permalink: /work/leadership-learning/leadership/resources/objective-and-subjective
 ---
 

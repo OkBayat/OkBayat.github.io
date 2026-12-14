@@ -3,6 +3,7 @@ layout: default
 title: تمایزهایی در اعمال گفتاری
 parent: Resources
 direction: rtl
+description: "چگونه با گفتن چیزی دست به عمل می‌زنیم؟ تمایز میان انواع اعمال گفتاری و اثر آن‌ها بر تعهدات."
 permalink: /work/leadership-learning/leadership/resources/distinctions-in-speech-acts
 ---
 

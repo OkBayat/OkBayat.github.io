@@ -3,6 +3,7 @@ layout: default
 title: انتخاب
 parent: Resources
 direction: rtl
+description: "انتخاب کردن از منظر راهبری و نقش دلایل و توجیه‌ها در تصمیم‌های فردی."
 permalink: /work/leadership-learning/leadership/resources/choose
 ---
 

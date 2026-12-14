@@ -1,0 +1,20 @@
+{% assign course_pages = site.html_pages | where: "parent", page.title %}
+{% assign completed_courses = course_pages | where: "course_state", "end" | sort: "nav_order" %}
+{% assign programs = completed_courses | group_by: "course_group" %}
+{% for program in programs %}
+  <h3>{{ program.name | escape }}</h3>
+  <ul>
+    {% for record in program.items %}
+      <li><a href="{{ record.url | relative_url }}">{{ record.title | escape }}</a> · <small>{{ record.course_venue | escape }}</small></li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+<h2>منابع و اسناد دوره‌ها</h2>
+<ul>
+  {% assign materials = course_pages | sort: "title" %}
+  {% for material in materials %}
+    {% unless material.course_state %}
+      <li><a href="{{ material.url | relative_url }}">{{ material.title | escape }}</a></li>
+    {% endunless %}
+  {% endfor %}
+</ul>

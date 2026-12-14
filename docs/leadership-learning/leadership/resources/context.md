@@ -3,6 +3,7 @@ layout: default
 title: بافتمان
 parent: Resources
 direction: rtl
+description: "بافتمان چگونه به آنچه در یک موقعیت می‌بینیم و اقدام‌هایی که ممکن می‌دانیم شکل می‌دهد؟"
 permalink: /work/leadership-learning/leadership/resources/context
 ---
 

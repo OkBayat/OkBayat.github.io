@@ -4,6 +4,7 @@ title: محتوای دوره‌ی راهبری
 parent: Courses
 direction: rtl
 nav_order: 3
+description: "معرفی سه بخش دورهٔ راهبری و شیوهٔ کار با مفاهیم، تمرین‌ها و تجربه‌های شخصی."
 permalink: /work/leadership-learning/courses/content-of-the-course
 ---
 

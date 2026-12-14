@@ -4,6 +4,7 @@ title: اصول اخلاقی
 parent: Coaching
 nav_order: 3
 direction: rtl
+description: "اصول اخلاقی کوچینگ و مسئولیت‌های حرفه‌ای کوچ در رابطه با مراجع و حفظ محرمانگی."
 permalink: /work/leadership-learning/learning-facilitation/coaching/code-of-ethics
 ---
 

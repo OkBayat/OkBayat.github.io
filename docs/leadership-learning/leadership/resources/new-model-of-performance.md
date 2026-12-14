@@ -3,6 +3,7 @@ layout: article
 title: مدل جدید عملکرد
 parent: Resources
 direction: rtl
+description: "بررسی مدل جدید عملکرد و رابطهٔ میان نحوهٔ تجربهٔ یک موقعیت و اقدام فرد در آن موقعیت."
 permalink: /work/leadership-learning/leadership/resources/new-model-of-performance
 ---
 

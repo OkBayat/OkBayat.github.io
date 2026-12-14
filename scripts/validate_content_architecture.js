@@ -545,9 +545,10 @@ for (const file of ["docs/about/cv.md", "docs/about/resume.md"]) {
     gruccia.length !== 1 ||
     !/Chief Technology Officer \(CTO\)/.test(gruccia[0]) ||
     !/Leadership Facilitator/.test(gruccia[0]) ||
+    /\|/.test(gruccia[0]) ||
     !/July 2024 [-–] Present/.test(gruccia[0])
   ) {
-    errors.add(`${file}: keep both current roles in one Gruccia entry`)
+    errors.add(`${file}: keep both current roles in one Gruccia entry without Markdown table separators`)
   }
 }
 if (!/July 2026 [-–] Present/.test(vocora?.body || "")) {

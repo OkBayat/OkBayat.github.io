@@ -3,6 +3,7 @@ layout: default
 title: قلم رو گفتگویی
 parent: Resources
 direction: rtl
+description: "قلمرو گفتگویی چیست و چگونه واژه‌های آشنا در یک زمینهٔ مشترک معنای تازه‌ای پیدا می‌کنند؟"
 permalink: /work/leadership-learning/leadership/resources/conversational-domain
 ---
 

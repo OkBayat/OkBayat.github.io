@@ -3,6 +3,7 @@ layout: default
 title: یکپارچگی - خلاصه
 parent: Resources
 direction: rtl
+description: "مرور کوتاه مفهوم یکپارچگی در زندگی و کار و نقش پایبندی به کلام در عملکرد."
 permalink: /work/leadership-learning/leadership/resources/integrity-summary
 ---
 

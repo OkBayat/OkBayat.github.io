@@ -23,6 +23,6 @@ It does not treat every course, participant account, or organizational observati
 - [Leadership](/work/leadership-learning/leadership) — leadership practice, source material, coaching history, and organizational questions.
 - [Human Transformation](/work/leadership-learning/human-transformation) — an independent inquiry and practice archive concerning learning, identity, language, context, and durable change.
 - [Learning & Facilitation](/work/leadership-learning/learning-facilitation) — learning settings, facilitator boundaries, coaching, and the question of learner ownership.
-- [Courses](/work/leadership-learning/courses) — current and historical course records, without implying that an archived course is open for enrollment.
+- [Courses](/work/leadership-learning/courses) — completed courses, session schedules, and teaching materials. Registration is closed.
 
 Related essays and media remain canonical under [Writing](/writing). Research Notes remain canonical under [Research & Practice](/research-practice/notes).
