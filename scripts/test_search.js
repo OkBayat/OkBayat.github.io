@@ -1,3 +1,7 @@
+const { execFileSync } = require("node:child_process")
+for (const script of ["just-the-docs", "site-search", "timeline"]) {
+  execFileSync(process.execPath, ["--check", `_site/assets/js/${script}.js`])
+}
 const assert = require("node:assert/strict")
 const rank = require("../assets/js/site-search.js")
 const index = require("../_site/assets/js/search-data.json")
